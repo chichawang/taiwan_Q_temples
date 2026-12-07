@@ -43,45 +43,5 @@ temple/
 │   ├── panel.js           # 右側滑動詳細資訊面板、故事與互動小測驗
 │   ├── passport.js        # 台灣神明護照 Modal（localStorage 持久化）
 │   └── app.js             # 漸進式啟動、統一即時搜尋與全局狀態管理
-├── data/                  # 建置後之靜態 JSON 資料
-└── scripts/
-    └── build_data.py      # XML 解析、神明分類正規化與 JSON 建置腳本
-```
+└── data/                  # 建置後之靜態 JSON 資料
 
-## 💻 本機預覽
-
-由於本專案使用瀏覽器原生 ES Modules（`<script type="module">`）與 `fetch('./data/...')`，請勿直接雙擊 `index.html`（`file://` 會被瀏覽器安全性擋下）：
-
-- **Windows 一鍵啟動**：直接雙擊專案資料夾中的 `啟動地圖預覽.bat`，即會自動啟動本機伺服器並開啟瀏覽器。
-- **手動終端機啟動**：在專案資料夾中執行：
-
-```bash
-python -m http.server 8765
-```
-
-接著在瀏覽器開啟 `http://localhost:8765/` 即可體驗。
-
-若要重新建置靜態資料：
-
-```bash
-python scripts/build_data.py
-```
-
-## 🚀 GitHub Pages 部署步驟
-
-本專案完全採用純靜態檔案與相對路徑（`./css/...`、`./js/...`、`./data/...`），並已附上 `.nojekyll` 檔案，可直接免費部署於 GitHub Pages（包含子路徑 Repository）：
-
-1. 在 GitHub 建立一個新的 Repository（例如 `taiwan-temple-map`）。
-2. 將本專案所有檔案（包含 `index.html`、`css/`、`js/`、`data/`、`.nojekyll`）推播至 `main` 分支：
-   ```bash
-   git init
-   git add .
-   git commit -m "Deploy Taiwan Q-Version Temple GIS Map"
-   git branch -M main
-   git remote add origin https://github.com/<你的帳號>/<你的Repository>.git
-   git push -u origin main
-   ```
-3. 前往 GitHub Repository 頁面，點選 **Settings** → 左側選單 **Pages**。
-4. 在 **Build and deployment** 的 **Source** 選擇 **Deploy from a branch**。
-5. **Branch** 選擇 `main`，資料夾選擇 `/ (root)`，點選 **Save**。
-6. 等待約 1–2 分鐘後，即可透過 `https://<你的帳號>.github.io/<你的Repository>/` 正式上線分享！
