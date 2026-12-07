@@ -1,0 +1,414 @@
+/* ==========================================================================
+   Taiwan Q-Version Temple GIS Map — Q-Deity Marker Styles & Animations
+   Compositor-only animations (transform & opacity) + full reduced-motion support
+   ========================================================================== */
+
+/* Clean Leaflet divIcon wrapper whenever it hosts a .q-marker */
+.leaflet-div-icon:has(.q-marker) {
+  background: transparent;
+  border: none;
+}
+
+/* ==========================================================================
+   Map Marker Structure & Tier Hierarchy
+   ========================================================================== */
+
+.q-marker {
+  --deity-color: var(--color-vermilion, #C43724);
+  --deity-bg: #FFF8EE;
+  --deity-accent: var(--color-gold-bright, #F4B942);
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -85%);
+  cursor: pointer;
+  user-select: none;
+  pointer-events: auto;
+  will-change: transform;
+}
+
+.q-marker-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: var(--deity-bg);
+  border: 2.5px solid var(--deity-color);
+  box-shadow: 0 4px 12px rgb(43 32 24 / 0.22), inset 0 1px 0 rgb(255 255 255 / 0.85);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.38s var(--ease-spring-fallback, cubic-bezier(0.34, 1.56, 0.64, 1));
+}
+
+@supports (transition-timing-function: linear(0, 1)) {
+  .q-marker-badge {
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease,
+      background-color 0.2s ease,
+      transform 0.48s var(--ease-spring, linear(0, 1.15, 0.96, 1));
+  }
+}
+
+.q-marker-pointer {
+  width: 0;
+  height: 0;
+  margin-top: -1px;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 7px solid var(--deity-color);
+  filter: drop-shadow(0 2px 2px rgb(43 32 24 / 0.2));
+}
+
+.q-marker-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  transform: translate(-50%, -62%) scale(1);
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* Tier Sizing */
+.q-marker--tier1 .q-marker-badge {
+  width: 54px;
+  height: 54px;
+  border-width: 3px;
+  border-color: var(--deity-accent);
+  box-shadow:
+    0 0 0 2.5px var(--deity-color),
+    0 6px 16px rgb(43 32 24 / 0.26);
+}
+
+.q-marker--tier2 .q-marker-badge {
+  width: 44px;
+  height: 44px;
+  border-width: 2.5px;
+}
+
+.q-marker--tier3 .q-marker-badge {
+  width: 36px;
+  height: 36px;
+  border-width: 2px;
+}
+
+.q-marker--tier4 .q-marker-badge {
+  width: 31px;
+  height: 31px;
+  border-width: 2px;
+}
+
+.q-marker--tier3 .q-marker-pointer,
+.q-marker--tier4 .q-marker-pointer {
+  border-left-width: 4px;
+  border-right-width: 4px;
+  border-top-width: 5px;
+}
+
+/* Featured & Selected States */
+.q-marker--featured .q-marker-ring {
+  width: 60px;
+  height: 60px;
+  border: 2px dashed var(--deity-accent);
+  opacity: 0.7;
+}
+
+.q-marker--selected {
+  z-index: 900 !important;
+}
+
+.q-marker--selected .q-marker-badge {
+  border-color: #D98A00;
+  box-shadow:
+    0 0 0 3px #FFFFFF,
+    0 0 0 6px #F4B942,
+    0 10px 24px rgb(196 55 36 / 0.34);
+  transform: scale(1.16) translateY(-3px);
+}
+
+.q-marker--selected .q-marker-ring {
+  width: 66px;
+  height: 66px;
+  border: 3px solid #F4B942;
+  opacity: 0.9;
+}
+
+/* Festival Count Badge */
+.q-marker-fest {
+  position: absolute;
+  top: -5px;
+  right: -6px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9999px;
+  background-color: #C43724;
+  color: #FFFFFF;
+  border: 1.5px solid #FFF8EE;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgb(0 0 0 / 0.25);
+}
+
+/* Temple Name Ribbon */
+.q-marker-ribbon {
+  margin-top: 2px;
+  max-width: 136px;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  background-color: rgb(255 250 242 / 0.95);
+  color: #2B2018;
+  border: 1px solid #D9C3A3;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-shadow: 0 2px 6px rgb(43 32 24 / 0.16);
+  pointer-events: none;
+}
+
+/* Tier 3/4 ribbons appear on hover, focus, or selection to keep dense maps readable */
+.q-marker--tier3 .q-marker-ribbon,
+.q-marker--tier4 .q-marker-ribbon {
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.q-marker:is(:hover, :focus-visible, .q-marker--selected) .q-marker-ribbon {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.q-marker--selected .q-marker-ribbon {
+  background-color: #C43724;
+  color: #FFFFFF;
+  border-color: #F4B942;
+}
+
+/* ==========================================================================
+   SVG Sub-Element Transform Origins
+   ========================================================================== */
+
+.q-deity-svg {
+  display: block;
+  overflow: visible;
+}
+
+.q-deity-svg :where(.q-body, .q-halo, .q-prop, .q-glow, .q-heart) {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.q-deity-svg .q-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.q-deity-svg :where(.q-tassel, .q-lantern) {
+  transform-box: fill-box;
+  transform-origin: top center;
+}
+
+.q-deity-svg .q-wheel {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* ==========================================================================
+   Keyframes (Compositor-Only: transform & opacity)
+   ========================================================================== */
+
+@keyframes q-bob-gentle {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(0, -2.2px, 0); }
+}
+
+@keyframes q-float-sacred {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(0, -2.8px, 0) scale(1.02); }
+}
+
+@keyframes q-bounce-lively {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  25% { transform: translate3d(0, -2.5px, 0) rotate(-2deg); }
+  75% { transform: translate3d(0, -1.8px, 0) rotate(2deg); }
+}
+
+@keyframes q-halo-pulse {
+  0%, 100% { opacity: 0.84; transform: scale(0.98); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+
+@keyframes q-sway {
+  0%, 100% { transform: rotate(-3.5deg); }
+  50% { transform: rotate(3.5deg); }
+}
+
+@keyframes q-prop-nod {
+  0%, 100% { transform: rotate(-2.5deg) translateY(0); }
+  50% { transform: rotate(3.5deg) translateY(-1px); }
+}
+
+@keyframes q-wheel-spin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.06); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes q-heart-float {
+  0%, 100% { opacity: 0.78; transform: translate3d(0, 0, 0) scale(0.95); }
+  50% { opacity: 1; transform: translate3d(0, -3px, 0) scale(1.1); }
+}
+
+@keyframes q-eye-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.12); }
+}
+
+@keyframes q-selected-ring-pulse {
+  0%, 100% { opacity: 0.92; transform: translate(-50%, -62%) scale(0.96); }
+  50% { opacity: 0.45; transform: translate(-50%, -62%) scale(1.14); }
+}
+
+@keyframes q-fest-pop {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+
+/* ==========================================================================
+   Motion Opt-In: Respect BOTH @media (prefers-reduced-motion) & body.reduce-motion
+   Default static state applies whenever reduced motion is requested.
+   ========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Interactive Hover Bounce */
+  body:not(.reduce-motion) .q-marker:hover .q-marker-badge {
+    transform: translate3d(0, -4px, 0) scale(1.1);
+  }
+
+  body:not(.reduce-motion) .q-marker--selected:hover .q-marker-badge {
+    transform: translate3d(0, -4px, 0) scale(1.18);
+  }
+
+  /* Selected Golden Ring Pulse & Festival Badge Pulse */
+  body:not(.reduce-motion) .q-marker--selected .q-marker-ring {
+    animation: q-selected-ring-pulse 2s ease-in-out infinite;
+  }
+
+  body:not(.reduce-motion) .q-marker-fest {
+    animation: q-fest-pop 2.8s ease-in-out infinite;
+  }
+
+  /* Gentle Eye Blink Across Q-Deities (4.8s cycle, WCAG 2.3.1 compliant) */
+  body:not(.reduce-motion) :where(
+    .q-anim-mazu, .q-anim-tudigong, .q-anim-guandi, .q-anim-guanyin,
+    .q-anim-buddha, .q-anim-xuantian, .q-anim-nezha, .q-anim-baosheng,
+    .q-anim-wangye, .q-anim-chenghuang, .q-anim-yuelao, .q-anim-wenchang,
+    .q-anim-qingshui, .q-anim-pioneer, .q-anim-shennong, .q-anim-yuhuang,
+    .q-anim-folk
+  ) .q-eye {
+    animation: q-eye-blink 4.8s ease-in-out infinite;
+  }
+
+  /* Individual Deity Character Animations (18 Canonical Categories) */
+  body:not(.reduce-motion) .q-anim-mazu .q-body { animation: q-bob-gentle 3.4s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-mazu .q-tassel { animation: q-sway 2.8s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-mazu .q-halo { animation: q-halo-pulse 3.4s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-tudigong .q-body { animation: q-bob-gentle 3.2s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-tudigong .q-prop { animation: q-prop-nod 2.6s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-guandi .q-body { animation: q-bob-gentle 3.8s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-guandi .q-prop { animation: q-prop-nod 3s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-guanyin .q-body { animation: q-float-sacred 3.8s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-guanyin .q-halo { animation: q-halo-pulse 4s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-guanyin .q-prop { animation: q-sway 3.4s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-buddha .q-body { animation: q-float-sacred 4.2s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-buddha .q-halo { animation: q-halo-pulse 3.6s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-xuantian .q-body { animation: q-bob-gentle 3.5s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-xuantian .q-prop { animation: q-prop-nod 2.4s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-nezha .q-body { animation: q-bounce-lively 2.4s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-nezha .q-wheel { animation: q-wheel-spin 2.2s linear infinite; }
+  body:not(.reduce-motion) .q-anim-nezha .q-prop { animation: q-sway 1.9s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-baosheng .q-body { animation: q-bob-gentle 3.6s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-baosheng .q-prop { animation: q-prop-nod 3s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-wangye .q-body { animation: q-bob-gentle 3.5s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-wangye .q-halo { animation: q-halo-pulse 3.5s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-chenghuang .q-body { animation: q-bob-gentle 3.8s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-chenghuang .q-prop { animation: q-prop-nod 2.8s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-yuelao .q-body { animation: q-bob-gentle 3.1s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-yuelao .q-heart { animation: q-heart-float 2.4s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-wenchang .q-body { animation: q-bob-gentle 3.4s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-wenchang .q-prop { animation: q-sway 2.6s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-qingshui .q-body { animation: q-bob-gentle 3.9s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-qingshui .q-prop { animation: q-halo-pulse 3.2s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-pioneer .q-body { animation: q-bob-gentle 3.4s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-pioneer .q-prop { animation: q-prop-nod 2.9s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-shennong .q-body { animation: q-bob-gentle 3.5s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-shennong .q-prop { animation: q-sway 2.8s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-yuhuang .q-body { animation: q-float-sacred 3.8s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-yuhuang .q-halo { animation: q-halo-pulse 3.2s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-yuhuang .q-tassel { animation: q-sway 3s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-folk .q-body { animation: q-bounce-lively 2.9s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-folk .q-glow { animation: q-halo-pulse 2.6s ease-in-out infinite; }
+
+  body:not(.reduce-motion) .q-anim-ancestral .q-body { animation: q-bob-gentle 4.2s ease-in-out infinite; }
+  body:not(.reduce-motion) .q-anim-ancestral .q-lantern { animation: q-sway 2.6s ease-in-out infinite; }
+}
+
+/* Explicit static fallback when user toggles reduce-motion dynamically */
+body.reduce-motion .q-marker-badge {
+  transition-duration: 0.01s;
+}
+
+@media (forced-colors: active) {
+  .q-marker-badge {
+    border-color: ButtonText;
+    background-color: Canvas;
+    box-shadow: none;
+  }
+
+  .q-marker--selected .q-marker-badge {
+    border-color: Highlight;
+    box-shadow: none;
+  }
+
+  .q-marker-ribbon {
+    background-color: Canvas;
+    color: CanvasText;
+    border-color: ButtonText;
+  }
+
+  .q-marker-fest {
+    background-color: Highlight;
+    color: HighlightText;
+    border-color: ButtonText;
+  }
+}

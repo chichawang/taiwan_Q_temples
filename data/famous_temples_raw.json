@@ -1,0 +1,1919 @@
+[
+  {
+    "xmlId": "1770679",
+    "displayName": "艋舺龍山寺",
+    "county": "臺北市",
+    "tier": 1,
+    "deityCat": "guanyin",
+    "foundedYear": 1738,
+    "foundedLabel": "清乾隆三年（1738年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "兩百多年前，泉州先民把家鄉龍山寺的觀音菩薩分靈帶來艋舺，建起這座守護城市的古廟。二戰空襲時大殿曾被炸毀，神奇的是觀音菩薩神像竟毫髮無傷地站在瓦礫中，從此更加遠近馳名！",
+    "funFact": "龍山寺前殿有全台少見的銅鑄龍柱，是大正年間重修時請名匠打造的超炫藝術品！",
+    "quiz": {
+      "question": "艋舺龍山寺主祀的神明是哪一位？",
+      "options": [
+        "觀世音菩薩",
+        "關聖帝君",
+        "保生大帝"
+      ],
+      "answer": 0,
+      "explain": "艋舺龍山寺主祀觀世音菩薩，同時後殿也陪祀媽祖、文昌帝君與月老等多位神明。"
+    },
+    "adultHistory": "清乾隆三年（1738年）由泉州三邑移民合資興建，1740年落成，為台北盆地歷史最悠久的名剎之一。現今建築群多為1920年代名匠王益順主持重修之三進四合院格局，兼具交趾陶、剪黏與木雕工藝精華，現為國定古蹟。",
+    "officialUrl": "https://www.lungshan.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%89%8B%E8%88%BA%E9%BE%8D%E5%B1%B1%E5%AF%BA",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1758983",
+    "displayName": "台北行天宮",
+    "county": "臺北市",
+    "tier": 1,
+    "deityCat": "guandi",
+    "foundedYear": 1968,
+    "foundedLabel": "民國五十七年（1968年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "行天宮是台北最特別的關公廟！這裡看不到香煙飄來飄去，也不賣金紙，連捐錢的功德箱都沒有，因為廟方希望大家只要帶著一顆善良真誠的心雙手合十拜拜，就已經是最好的禮物了！",
+    "funFact": "行天宮穿著水藍色道袍的「效勞生」志工阿嬤，每天幫無數大小朋友免費「收驚」祈福。",
+    "quiz": {
+      "question": "走進台北行天宮參拜，你會發現這裡有哪一項特別的規定？",
+      "options": [
+        "必須買一大疊金紙",
+        "不燒香、不設功德箱，提倡心誠則靈",
+        "只能用台語祈禱"
+      ],
+      "answer": 1,
+      "explain": "台北行天宮自2014年起全面撤除香爐與供桌，也不設功德箱與販售金紙，推動環保與正信。"
+    },
+    "adultHistory": "源流始於1943年玄空師父於迪化街創立之行天堂，台北本宮於1962年動工、1968年落成，主祀以關聖帝君為首之五聖恩主。以「不設功德箱、不焚化金紙、不演戲酬神、免費收驚」聞名全台，並設立圖書館與醫院回饋社會。",
+    "officialUrl": "https://www.ht.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%A1%8C%E5%A4%A9%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1756180",
+    "displayName": "烘爐地南山福德宮",
+    "county": "新北市",
+    "tier": 1,
+    "deityCat": "tudigong",
+    "foundedYear": 1756,
+    "foundedLabel": "清乾隆二十一年（1756年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "住在中和半山腰上的烘爐地土地公，擁有全台灣超高人氣！登山步道旁站著一尊高達一百多台尺的巨大土地公爺爺，晚上來這裡拜拜時，還可以順便俯瞰整個大台北閃閃發亮的夜景喔！",
+    "funFact": "大殿裡藏著清代用三塊石板搭成的古早「石頭小廟」，形成奇特的「廟中廟」景觀！",
+    "quiz": {
+      "question": "烘爐地南山福德宮正殿裡面，保留了什麼珍貴的古早特色？",
+      "options": [
+        "三塊石板搭成的「廟中廟」",
+        "海底龍宮的珊瑚柱",
+        "清朝蒸汽火車頭"
+      ],
+      "answer": 0,
+      "explain": "先民早期以三塊石板簡樸立祠祭拜土地公，後來擴建大廟時將原始石板小廟保留在正殿內，成為廟中廟。"
+    },
+    "adultHistory": "清乾隆年間漳州詔安移民呂德進等人拓墾南勢角時，於南勢角山（烘爐塞山）以石板立祠。後經1960年代起擴建與1996年巨型土地公神像落成，成為北台灣極具代表性的24小時財神與土地公聖地。",
+    "officialUrl": "https://www.hunglodei.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%83%98%E7%88%90%E5%9C%B0%E5%8D%97%E5%B1%B1%E7%A6%8F%E5%BE%B7%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1764027",
+    "displayName": "三峽清水祖師廟",
+    "county": "新北市",
+    "tier": 1,
+    "deityCat": "qingshui",
+    "foundedYear": 1769,
+    "foundedLabel": "清乾隆三十四年（1769年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "三峽祖師廟被稱作「東方藝術殿堂」！戰後由台灣知名畫家李梅樹爺爺花費將近四十年指揮重建，裡面每一根石柱、銅雕和木刻都像博物館的藝術品，還藏著西洋美術大師的設計巧思呢！",
+    "funFact": "廟裡的石柱數量高達一百多根，其中著名的「百鳥朝梅柱」上雕刻了整整一百隻不同姿態的鳥兒！",
+    "quiz": {
+      "question": "戰後花費數十年心血主持三峽祖師廟重建的台灣著名畫家是誰？",
+      "options": [
+        "陳澄波",
+        "李梅樹",
+        "張大千"
+      ],
+      "answer": 1,
+      "explain": "本土畫家李梅樹教授自1947年起主持三峽長福巖重建，融合傳統匠藝與西方美學，成就東方藝術殿堂。"
+    },
+    "adultHistory": "又稱長福巖，清乾隆三十四年（1769年）由安溪移民建廟完工。歷經1833年地震與1895年乙未抗日焚毀而二度重建；1947年起由畫家李梅樹主持第三次重建，彙集全台頂尖石雕、木雕與銅鑄名匠精雕細琢，現為新北市定古蹟。",
+    "officialUrl": "http://www.longfuyan.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B3%BD%E7%A5%96%E5%B8%AB%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1750633",
+    "displayName": "基隆慶安宮",
+    "county": "基隆市",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1780,
+    "foundedLabel": "清乾隆四十五年（1780年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "基隆慶安宮有個超溫暖的故事！以前基隆常發生不同家鄉移民吵架的事件，大家後來決定把來自湄洲、泉州、漳州的三尊媽祖一起請進廟裡同住，用愛和媽祖的祝福讓所有居民變成好朋友！",
+    "funFact": "基隆慶安宮俗稱「基隆媽」，與奠濟宮、基隆城隍廟並稱「基隆三大廟」，也是基隆中元祭的起源重鎮！",
+    "quiz": {
+      "question": "基隆慶安宮為了化解早期移民之間的衝突，採取了什麼特別的做法？",
+      "options": [
+        "同時供奉湄洲、泉州、漳州三尊媽祖",
+        "把廟建在船上輪流停靠",
+        "每天舉辦划龍舟比賽"
+      ],
+      "answer": 0,
+      "explain": "慶安宮「三媽同奉」象徵化解漳泉械鬥、促進地方族群融合，是全台罕見的歷史見證。"
+    },
+    "adultHistory": "清乾隆四十五年（1780年）初創於牛稠港，嘉慶二十年（1815年）遷建現址，為基隆市中心「基隆三大廟」之一。同時奉祀湄洲媽、泉州媽、漳州媽「三媽同殿」，見證北台灣族群從對立走向和解與中元祭輪值秩序的建立。",
+    "officialUrl": "https://www.keelungqingan.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E6%85%B6%E5%AE%89%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1762013",
+    "displayName": "桃園景福宮",
+    "county": "桃園市",
+    "tier": 1,
+    "deityCat": "pioneer",
+    "foundedYear": 1745,
+    "foundedLabel": "清乾隆十年（1745年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "老桃園人都親切地稱呼景福宮為「桃園大廟」！兩百多年前，漳州移民在桃園開墾時蓋了這座廟宇奉祀開漳聖王，以前城市還沒那麼熱鬧的時候，整座桃園城就是以景福宮為中心向外發展的呢！",
+    "funFact": "景福宮正殿的木結構由知名大木匠師陳應彬設計，屋頂脊飾和「重簷歇山式」大殿氣勢非常壯觀！",
+    "quiz": {
+      "question": "被稱為「桃園大廟」的景福宮，主祀哪一位守護開墾先民的神明？",
+      "options": [
+        "開漳聖王",
+        "月下老人",
+        "清水祖師"
+      ],
+      "answer": 0,
+      "explain": "桃園景福宮主祀漳州先民的守護神「開漳聖王」（陳元光），是桃園市區發展的核心地標。"
+    },
+    "adultHistory": "清乾隆十年（1745年）由漳州移民簡岳捐地草創，嘉慶十六年（1811年）完成大廟興建，並成為昔日桃園十五街庄之信仰中心。1923年重修由大師陳應彬設計建築構架，現為桃園市定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E6%99%AF%E7%A6%8F%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748245",
+    "displayName": "新竹都城隍廟",
+    "county": "新竹市",
+    "tier": 1,
+    "deityCat": "chenghuang",
+    "foundedYear": 1748,
+    "foundedLabel": "清乾隆十三年（1748年）",
+    "heritageLevel": "市定古蹟",
+    "kidStory": "新竹都城隍廟是全台灣官階最高的城隍廟喔！因為清朝皇帝特別封祂為「威靈公都城隍」，地位就像古代的大總統府一樣。廟口前滿滿的貢丸、米粉和潤餅美食，更是來新竹必逛的美食樂園！",
+    "funFact": "光緒皇帝曾御賜「金門保障」匾額給新竹都城隍廟，這塊珍貴的金字大匾至今還掛在廟裡！",
+    "quiz": {
+      "question": "為什麼新竹都城隍廟被稱為全台官階最高的城隍廟？",
+      "options": [
+        "蓋在全台灣最高的山頂上",
+        "清代受敕封為「威靈公都城隍」，位階相當省級",
+        "廟裡的香爐是純金打造的"
+      ],
+      "answer": 1,
+      "explain": "清光緒年間因法臺之役祈禱護佑有功，受敕封晉升為「晉封威靈公新竹都城隍」，成為全台最高階城隍。"
+    },
+    "adultHistory": "清乾隆十三年（1748年）由淡水同知曾日瑛倡建，為清代北台灣竹塹城最重要之官祀廟宇。1887年因中法戰爭護佑有功，晉封為「晉封威靈公新竹都城隍」，廟內保留大量清代匾額與精美木雕，現為新竹市定古蹟。",
+    "officialUrl": "https://www.hchct.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1764988",
+    "displayName": "新埔褒忠亭義民廟",
+    "county": "新竹縣",
+    "tier": 1,
+    "deityCat": "pioneer",
+    "foundedYear": 1788,
+    "foundedLabel": "清乾隆五十三年（1788年）",
+    "heritageLevel": "縣定古蹟",
+    "kidStory": "新埔義民廟供奉的不是古代大陸來的神明，而是真真正正在台灣保衛家園的英雄「義民爺」喔！兩百多年前大家為了保護鄉里挺身而出，後來乾隆皇帝感動地親賜「褒忠」匾額，成為台灣客家精神的重要象徵！",
+    "funFact": "義民廟的義民祭由桃竹十五大庄輪流主辦，每年農曆七月的神豬比賽與放水燈非常壯觀！",
+    "quiz": {
+      "question": "新埔褒忠亭義民廟主要紀念的是哪一群英雄？",
+      "options": [
+        "明朝航海探險家",
+        "清代保衛家園的本地義民先烈",
+        "三國時期的將軍"
+      ],
+      "answer": 1,
+      "explain": "義民爺源自清乾隆年間林爽文事件中挺身護鄉而犧牲的台灣義民，是本土生成的忠義信仰。"
+    },
+    "adultHistory": "清乾隆五十三年（1788年）為安葬林爽文事件中保衛鄉土犧牲之義民忠骸而建，乾隆五十五年正廳落成，獲御賜「褒忠」匾。作為桃竹苗十五聯庄客家信仰總壇與無形文化資產「褒忠亭義民節祭典」核心，現為新竹縣定古蹟。",
+    "officialUrl": "https://www.hsinpuyimin.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%A4%92%E5%BF%A0%E4%BA%AD%E7%BE%A9%E6%B0%91%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1770084",
+    "displayName": "白沙屯拱天宮",
+    "county": "苗栗縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1863,
+    "foundedLabel": "清同治二年（1863年）",
+    "heritageLevel": "國家重要民俗",
+    "kidStory": "白沙屯媽祖最出名的就是坐著粉紅色車頂的轎子，被大家暱稱為「粉紅超跑」！每年往北港進香時完全沒有固定路線，全由媽祖親自帶路轉彎、衝進學校和民宅賜福，每次都讓大家驚呼連連！",
+    "funFact": "白沙屯媽祖進香是全台灣徒步距離最遠的進香活動，來回將近四百公里呢！",
+    "quiz": {
+      "question": "白沙屯媽祖的神轎因為什麼特徵而被信眾暱稱為「粉紅超跑」？",
+      "options": [
+        "轎子裝有賽車引擎",
+        "披著粉紅色防雨轎頂且行進速度很快",
+        "神轎是電動玩具車改裝的"
+      ],
+      "answer": 1,
+      "explain": "白沙屯媽祖鑾轎上方覆蓋粉紅色防雨帆布，加上行轎節奏明快靈動，被暱稱為「粉紅超跑」。"
+    },
+    "adultHistory": "清咸豐年間倡建，同治二年（1863年）完工。白沙屯媽祖每年徒步往返雲林北港朝天宮進香，以「無固定路線、全憑神轎行轎擇路」聞名，並與山邊媽祖合轎同行，2010年登錄為國家重要民俗。",
+    "officialUrl": "https://www.baishatun.com.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1764851",
+    "displayName": "大甲鎮瀾宮",
+    "county": "臺中市",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1732,
+    "foundedLabel": "清雍正十年（1732年）",
+    "heritageLevel": "國家重要民俗",
+    "kidStory": "大甲鎮瀾宮是全台灣最具知名度的媽祖廟之一！每年農曆三月，大甲媽祖都會展開九天八夜的大旅行，徒步走過台中、彰化、雲林、嘉義四個縣市，沿途數十萬人一起鑽轎腳祈福，像一場超盛大的嘉年華！",
+    "funFact": "大甲鎮瀾宮地下室展示廳裡，還珍藏著一尊價值連城、重達兩百多公斤的純金媽祖神像喔！",
+    "quiz": {
+      "question": "大甲鎮瀾宮每年農曆三月舉辦的盛大「大甲媽祖遶境進香」，目前通常為期幾天幾夜？",
+      "options": [
+        "三天兩夜",
+        "五天四夜",
+        "九天八夜"
+      ],
+      "answer": 2,
+      "explain": "大甲媽祖遶境進香為期九天八夜、跨越中南部四縣市約三百四十公里，被聯合國教科文組織相關機構讚譽為世界三大宗教盛事之一。"
+    },
+    "adultHistory": "清雍正十年（1732年）建立小祠，乾隆三十五年（1770年）擴建定名「鎮瀾宮」。每年農曆三月舉辦九天八夜徒步遶境往新港奉天宮進香，「大甲媽祖遶境進香」於2010年獲文化部指定為國家重要民俗。",
+    "officialUrl": "http://www.dajiamazu.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%94%B2%E9%8E%AE%E7%80%BE%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1766323",
+    "displayName": "鹿港天后宮",
+    "county": "彰化縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1591,
+    "foundedLabel": "明萬曆十九年（1591年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "鹿港天后宮是台灣唯一奉祀湄洲祖廟「開基媽祖」的百年古廟！因為幾百年來受到好多信徒拜拜的香火薰陶，這尊開基媽祖的臉龐已經變成亮亮的烏黑顏色，大家親切地稱呼祂「黑面媽」喔！",
+    "funFact": "鹿港天后宮正殿的八卦藻井是由泉州大木匠師王樹發設計的，完全不用一根釘子就能卡得超穩固！",
+    "quiz": {
+      "question": "鹿港天后宮的「開基媽祖」神像，因為長期受香火薰陶而呈現什麼顏色？",
+      "options": [
+        "亮黑色（俗稱黑面媽）",
+        "天藍色",
+        "草綠色"
+      ],
+      "answer": 0,
+      "explain": "1683年施琅平臺時請來之湄洲開基二媽神像長期受香煙薰染成烏黑亮澤，被尊稱為「黑面媽」。"
+    },
+    "adultHistory": "相傳明萬曆十九年（1591年）草創，康熙二十二年（1683年）施琅留祀湄洲開基二媽聖像，雍正三年（1725年）遷建現址。建築經王益順等名匠整修，木雕彩繪極具藝術價值，2019年升格為國定古蹟。",
+    "officialUrl": "https://www.lugangmazu.org/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1756124",
+    "displayName": "竹山紫南宮",
+    "county": "南投縣",
+    "tier": 1,
+    "deityCat": "tudigong",
+    "foundedYear": 1745,
+    "foundedLabel": "清乾隆十年（1745年）",
+    "heritageLevel": "無形文化資產（民俗）",
+    "kidStory": "南投竹山紫南宮是全台灣最會借錢給大家的超大方土地公廟！大人只要擲出聖筊，就能向土地公借「發財金」創業做生意；每年元宵節後還有超級熱鬧的「吃丁酒」活動，讓全台灣遊客一起分享平安福氣！",
+    "funFact": "紫南宮旁還蓋了一座造型超像金筍、花費數千萬元打造的「七星級豪華公廁」喔！",
+    "quiz": {
+      "question": "竹山紫南宮最著名的兩項傳統民俗活動是什麼？",
+      "options": [
+        "燒王船與搶孤",
+        "借發財金與吃丁酒",
+        "放天燈與炸寒單"
+      ],
+      "answer": 1,
+      "explain": "「竹山社寮紫南宮借金」與「竹山社寮紫南宮吃丁酒」皆被登錄為南投縣無形文化資產。"
+    },
+    "adultHistory": "清乾隆十年（1745年）初建「竹腳崎土地公廟」，咸豐五年（1855年）重修易名為「紫南宮」。戰後因社寮聚落居民求借「福德金」週轉致富口碑遠播，與元宵翌日的「吃丁酒」同列南投縣文化資產。",
+    "officialUrl": "https://www.xn--9krt41e.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E5%B1%B1%E7%B4%AB%E5%8D%97%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1752271",
+    "displayName": "北港朝天宮",
+    "county": "雲林縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1694,
+    "foundedLabel": "清康熙三十三年（1694年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "北港朝天宮是台灣歷史最久的媽祖信仰中心之一，每年農曆三月「北港迎媽祖」的時候，街上會有超壯觀的「犁炮」放鞭炮儀式，還有裝扮成歷史故事人物的「藝閣」花車沿途撒糖果給小朋友接喔！",
+    "funFact": "北港朝天宮正殿的大神桌底下有一口古井，位置剛好就在鎮殿媽祖的寶座正下方呢！",
+    "quiz": {
+      "question": "北港迎媽祖繞境時，小朋友最期待哪一種裝扮成神話人物、沿途發糖果的花車遊行？",
+      "options": [
+        "真人藝閣",
+        "潛水艇花車",
+        "高空熱氣球"
+      ],
+      "answer": 0,
+      "explain": "北港真人藝閣是台灣保存最完整的傳統花車藝術，車上由孩童扮成歷史神話角色沿途撒糖果送福氣。"
+    },
+    "adultHistory": "清康熙三十三年（1694年）臨濟宗僧侶樹璧和尚奉湄洲媽祖金身登陸笨港建廟，至今分靈遍及海內外數千座廟宇，是台灣「僧侶主持型」媽祖廟的代表。建築由陳應彬設計，現為國定古蹟，其迎媽祖亦為國家重要民俗。",
+    "officialUrl": "https://www.matsu.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B8%AF%E6%9C%9D%E5%A4%A9%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1768693",
+    "displayName": "嘉義城隍廟",
+    "county": "嘉義市",
+    "tier": 1,
+    "deityCat": "chenghuang",
+    "foundedYear": 1715,
+    "foundedLabel": "清康熙五十四年（1715年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "嘉義城隍廟已經有三百多年歷史了！清朝皇帝曾稱讚嘉義城隍爺很靈驗，特地封祂為「綏靖侯」，這座廟的屋頂和門神都是台灣頂級藝術大師的作品，現在還是全嘉義市唯一的國定古蹟廟宇喔！",
+    "funFact": "嘉義城隍廟擁有台灣廟宇中少見的「八獅座」大木構造，以及傳說會跟著人轉動的「大算盤」！",
+    "quiz": {
+      "question": "嘉義城隍廟在清代曾獲皇帝敕封，是諸羅（今嘉義）唯一獲得什麼級別認證的廟宇？",
+      "options": [
+        "國家公園",
+        "國定古蹟",
+        "世界自然遺產"
+      ],
+      "answer": 1,
+      "explain": "嘉義城隍廟於2015年由縣市定古蹟升格為國定古蹟，保有陳玉峰彩繪與王錦木大木作等國寶級工藝。"
+    },
+    "adultHistory": "清康熙五十四年（1715年）由諸羅知縣周鍾瑄倡建，是清代諸羅縣唯一官祀城隍廟，光緒年間因護城有功獲封「綏靖侯」。現存廟貌融合陳玉峰彩繪、王錦木大木結構與林添木交趾陶，2015年升格為國定古蹟。",
+    "officialUrl": "https://www.cycht.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%98%89%E7%BE%A9%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1753158",
+    "displayName": "新港奉天宮",
+    "county": "嘉義縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1811,
+    "foundedLabel": "清嘉慶十六年（1811年）",
+    "heritageLevel": "縣定古蹟",
+    "kidStory": "新港奉天宮裡面住著一尊超級可愛的明星神明「虎爺將軍」！別間廟的虎爺大多坐在神桌底下，只有新港奉天宮的虎爺公曾救駕皇帝有功，獲賜頭戴金花，可以威風凜凜地坐在供桌上給大家摸摸換財氣喔！",
+    "funFact": "每年大甲媽祖繞境九天八夜的終點站，就是來到嘉義新港奉天宮舉行祝壽大典！",
+    "quiz": {
+      "question": "新港奉天宮的「虎爺公」因為有特殊功勳，和其他廟宇的虎爺有什麼不一樣？",
+      "options": [
+        "虎爺公頭戴金花、坐在供桌上",
+        "虎爺公會飛到屋頂上",
+        "虎爺公住在水池裡"
+      ],
+      "answer": 0,
+      "explain": "相傳新港奉天宮虎爺因護駕有功受皇帝敕封「狀元虎」，頭插金花且安奉於供桌上，全台少見。"
+    },
+    "adultHistory": "承襲清康熙三十九年（1700年）笨港天后宮香火，因嘉慶初年笨港溪改道沖毀舊廟，信眾隨王得祿等人倡議遷建麻園寮（今新港），於嘉慶十六年（1811年）落成定名「奉天宮」。現為嘉義縣定古蹟及大甲媽進香駐駕重鎮。",
+    "officialUrl": "https://www.hsinkangmazu.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B8%AF%E5%A5%89%E5%A4%A9%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1771286",
+    "displayName": "南鯤鯓代天府",
+    "county": "臺南市",
+    "tier": 1,
+    "deityCat": "wangye",
+    "foundedYear": 1662,
+    "foundedLabel": "明永曆十六年（1662年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "南鯤鯓代天府被稱作「台灣王爺總廟」，裡面住著超威武的李、池、吳、朱、范五位王爺兄弟！傳說很久以前王爺跟小神明「囝仔公」曾經為了搶風水寶地展開大比拚，最後在觀音菩薩調解下握手言和變成好鄰居呢！",
+    "funFact": "南鯤鯓代天府廟門口的「五門式大牌樓」是用十二根巨大紅檜木卡榫組成的，氣勢超級震撼！",
+    "quiz": {
+      "question": "南鯤鯓代天府主祀的「五府千歲」，是哪五位姓氏的王爺？",
+      "options": [
+        "李、池、吳、朱、范",
+        "劉、關、張、趙、馬",
+        "福、祿、壽、喜、財"
+      ],
+      "answer": 0,
+      "explain": "南鯤鯓代天府奉祀李、池、吳、朱、范五府千歲，全臺分靈廟宇超過兩萬座，有「台灣王爺總廟」之稱。"
+    },
+    "adultHistory": "始建於明鄭永曆十六年（1662年）南鯤鯓沙汕，清嘉慶二十二年（1817年）遷建於槺榔山虎穴現址，道光二年（1822年）落成。為台灣王爺信仰總廟，融合閩南傳統建築藝術與民俗神話，現為國定古蹟，其進香期亦為國家重要民俗。",
+    "officialUrl": "https://www.nkstemple.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%AF%A4%E9%AF%93%E4%BB%A3%E5%A4%A9%E5%BA%9C",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1759946",
+    "displayName": "臺南大天后宮",
+    "county": "臺南市",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1683,
+    "foundedLabel": "清康熙二十二年（1683年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "臺南大天后宮以前可是明朝王爺「寧靖王」住過的王府豪宅喔！清朝將軍施琅來到台灣後，決定把這座王府改建成全台灣第一座由政府蓋的官方媽祖廟，裡面還保存了好多皇帝親手寫的匾額和古碑！",
+    "funFact": "大天后宮裡還供奉了府城四大月老之一，特別擅長幫情侶把愛心黏緊緊的「緣粉」非常有名！",
+    "quiz": {
+      "question": "臺南大天后宮在改建為媽祖廟之前，原本是什麼地方？",
+      "options": [
+        "明朝寧靖王朱術桂的府邸",
+        "古代漁民的魚市場",
+        "荷蘭人的燈塔"
+      ],
+      "answer": 0,
+      "explain": "臺南大天后宮前身為明鄭寧靖王府邸，1683年改建為「東寧天妃宮」，是台灣首座官建媽祖廟。"
+    },
+    "adultHistory": "原為明寧靖王朱術桂府邸，清康熙二十二年（1683年）施琅平臺後奏請改建為「天妃宮」，後加封天后而稱大天后宮，為台灣第一座官建媽祖廟及列入春秋祀典之廟宇。保留明代王府建築格局與多面清代御匾，為國定古蹟。",
+    "officialUrl": "https://www.greatmazu.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E5%A4%A7%E5%A4%A9%E5%90%8E%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1760330",
+    "displayName": "佛光山寺",
+    "county": "高雄市",
+    "tier": 1,
+    "deityCat": "buddha",
+    "foundedYear": 1967,
+    "foundedLabel": "民國五十六年（1967年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "佛光山是南台灣佔地最廣闊的佛教聖地！以前這裡只是一座荒涼的麻竹園山坡，星雲大師在1967年帶領大家一磚一瓦蓋起大雄寶殿與佛陀紀念館。站在高高的接引大佛旁，能感受到滿滿的莊嚴與平靜！",
+    "funFact": "佛光山旁的佛陀紀念館坐落著高達108公尺的青銅大佛，館內還常常舉辦適合親子同遊的3D佛教故事展！",
+    "quiz": {
+      "question": "是哪一位高僧在1967年於高雄大樹開創了佛光山？",
+      "options": [
+        "星雲大師",
+        "玄奘法師",
+        "鑑真和尚"
+      ],
+      "answer": 0,
+      "explain": "星雲大師於1967年在高雄大樹創立佛光山，推廣「人間佛教」，並將文化、教育與公益帶向全世界。"
+    },
+    "adultHistory": "1967年由星雲大師率弟子於高雄大樹購地開山創建，提倡「人間佛教」理念，以文化、教育、慈善、共修為四大宗旨。園區涵蓋大雄寶殿、大佛城與2011年落成之佛陀紀念館，成為國際著名的漢傳佛教叢林道場。",
+    "officialUrl": "https://www.fgs.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%85%89%E5%B1%B1",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748581",
+    "displayName": "高雄三鳳宮",
+    "county": "高雄市",
+    "tier": 1,
+    "deityCat": "nezha",
+    "foundedYear": 1673,
+    "foundedLabel": "明永曆二十七年（1673年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "高雄三鳳宮是全台灣規模數一數二的哪吒三太子廟！到了晚上，廟裡中庭掛起數百盞大紅燈籠，倒映在天井地板上美得像電影場景一樣，好多攝影師都特地來拍這裡的超夢幻紅燈籠夜景喔！",
+    "funFact": "三鳳宮最早建於明鄭時期，原本叫「三鳳亭」，後來在1971年請名建築師謝自南設計成現今宏偉的北方宮殿式建築！",
+    "quiz": {
+      "question": "高雄三鳳宮中庭入夜後最著名、吸引無數攝影迷拍照的打卡景觀是什麼？",
+      "options": [
+        "數百盞整齊排列的火紅大燈籠",
+        "彩色霓虹摩天輪",
+        "會噴水的銅獅子"
+      ],
+      "answer": 0,
+      "explain": "三鳳宮兩層樓中庭懸掛成排火紅燈籠，在夜色與對稱北方宮殿屋簷映襯下成為高雄知名攝影聖地。"
+    },
+    "adultHistory": "初創於明鄭永曆二十七年（1673年），舊稱「三鳳亭」，為昔日三塊厝重要信仰中心。1964年因開闢道路遷至現址，1971年由大師謝自南設計成台灣罕見的宏偉北方宮殿式三太子廟宇，門神更由彩繪大師潘麗水親繪。",
+    "officialUrl": "http://www.sunfong.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%B8%89%E9%B3%B3%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1764324",
+    "displayName": "東港東隆宮",
+    "county": "屏東縣",
+    "tier": 1,
+    "deityCat": "wangye",
+    "foundedYear": 1706,
+    "foundedLabel": "清康熙四十五年（1706年）",
+    "heritageLevel": "國家重要民俗",
+    "kidStory": "走進屏東東港東隆宮，第一眼就會被金光閃閃、高大雄偉的「黃金牌樓」閃到眼睛！這裡每三年都會舉行一次震撼全台灣的「東港迎王平安祭典」，大家會把做工超精緻的大王船推到沙灘上點火送神，保佑海邊漁民平安！",
+    "funFact": "東隆宮裡還有「打大板改運」的傳統儀式，由廟方班頭輕輕拍打臀部象徵打走壞運氣！",
+    "quiz": {
+      "question": "東港東隆宮每三年舉辦一次的「迎王平安祭典」，最後一個高潮儀式是什麼？",
+      "options": [
+        "在沙灘上送王（燒王船）",
+        "爬上竹竿搶孤",
+        "把神像放進海底潛水"
+      ],
+      "answer": 0,
+      "explain": "東港迎王平安祭典最後一日會在鎮海公園沙灘舉行「送王（燒王船）」，象徵請千歲爺載走瘟疫與厄運。"
+    },
+    "adultHistory": "相傳創於清康熙四十五年（1706年），主祀溫府千歲，1894年遷建現址「浮水蓮花」穴。1997年完工的金箔山門牌樓成為東港地標，每三年一科的「東港迎王平安祭典」於2010年登錄為國家重要民俗。",
+    "officialUrl": "https://www.66.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%B8%AF%E6%9D%B1%E9%9A%86%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1749306",
+    "displayName": "四結福德廟",
+    "county": "宜蘭縣",
+    "tier": 1,
+    "deityCat": "tudigong",
+    "foundedYear": 1875,
+    "foundedLabel": "清光緒元年（1875年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "宜蘭五結的四結福德廟，有「全台灣最有錢土地公廟」的超酷稱號！廟頂上坐著一尊十二層樓高的巨型銅雕土地公，大殿裡還供奉著一尊使用超過兩百公斤純金打造、閃耀金色光芒的金身土地公喔！",
+    "funFact": "來到四結福德廟還可以摸大元寶、過七星平安橋，並敲響許願大鐘祈福！",
+    "quiz": {
+      "question": "四結福德廟最吸引大家前來朝聖的鎮廟之寶是什麼？",
+      "options": [
+        "全台最大的純金金身土地公",
+        "一艘清代木造帆船",
+        "會自己報時的古銅鐘"
+      ],
+      "answer": 0,
+      "explain": "四結福德廟供奉重達兩百餘公斤的純金土地公神像與巨型戶外銅雕土地公，聞名全臺。"
+    },
+    "adultHistory": "清光緒元年（1875年）創立，為宜蘭縣五結鄉四結地區重要信仰中心。1990年代起歷經改向重建與擴建，先後安奉巨型銅雕神像及全國最大的純金金身土地公，融合宗教觀光與傳統祈福文化。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E7%B5%90%E7%A6%8F%E5%BE%B7%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1754167",
+    "displayName": "花蓮勝安宮",
+    "county": "花蓮縣",
+    "tier": 1,
+    "deityCat": "folk",
+    "foundedYear": 1950,
+    "foundedLabel": "民國三十九年（1950年）",
+    "heritageLevel": "縣定民俗（文化資產）",
+    "kidStory": "花蓮吉安的勝安宮和隔壁的慈惠堂，是全台灣「王母娘娘」信仰起飛的地方喔！傳說1949年王母娘娘在花蓮的茅草屋顯靈降駕，幫助很多生病的居民恢復健康，從此開枝散葉成為遍布全台灣的母娘聖地！",
+    "funFact": "勝安宮裡的母娘信仰有獨樹一幟的「契子（乾兒子）」儀式，祈求王母娘娘幫忙保佑小孩平安長大！",
+    "quiz": {
+      "question": "花蓮勝安宮被公認為台灣哪一位女神信仰的重要發源地？",
+      "options": [
+        "天上王母娘娘（瑤池金母）",
+        "天上聖母媽祖",
+        "七星娘娘"
+      ],
+      "answer": 0,
+      "explain": "花蓮勝安宮（1950年建堂）與毗鄰的花蓮慈惠堂同為台灣戰後「王母娘娘／瑤池金母」信仰發源總廟。"
+    },
+    "adultHistory": "源於1949年農曆六月十三日王母娘娘於吉安北昌村顯化降鸞的傳奇，1950年搭建茅草屋「勝化堂」並定名「勝安宮」，為台灣最早主祀虛空無極天上王母娘娘之總廟，其遶境活動已被登錄為花蓮縣民俗文化資產。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%8A%B1%E8%93%AE%E5%8B%9D%E5%AE%89%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1774819",
+    "displayName": "台東天后宮",
+    "county": "臺東縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1891,
+    "foundedLabel": "清光緒十七年（1891年）",
+    "heritageLevel": "歷史建築",
+    "kidStory": "台東天后宮是清朝皇帝蓋在東台灣的最後一座官方媽祖廟！以前台東還叫做「埤南」，清軍將領因為祈求媽祖平安度過危機，發起募款蓋了這座廟，光緒皇帝還特別送來寫著「靈昭誠佑」的大匾額呢！",
+    "funFact": "每年元宵節台東最熱鬧的繞境盛會，就是由台東天后宮領軍主辦「元宵神明遶境祈福」喔！",
+    "quiz": {
+      "question": "台東天后宮珍藏著哪一位清朝皇帝御賜的「靈昭誠佑」匾額？",
+      "options": [
+        "康熙皇帝",
+        "乾隆皇帝",
+        "光緒皇帝"
+      ],
+      "answer": 2,
+      "explain": "台東天后宮落成於1891年，因感念媽祖護佑軍民平定大庄事件，獲光緒皇帝御賜「靈昭誠佑」匾額。"
+    },
+    "adultHistory": "清光緒十五年（1889年）張兆連倡建、光緒十七年（1891年）落成，是清代東台灣唯一由官方主導興建並受朝廷賜匾的媽祖廟（舊稱埤南天后宮）。保留清代碑碣與古匾，現為臺東縣歷史建築。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%87%BA%E6%9D%B1%E5%A4%A9%E5%90%8E%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1760718",
+    "displayName": "澎湖天后宮",
+    "county": "澎湖縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1604,
+    "foundedLabel": "明萬曆三十二年（1604年）以前",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "澎湖天后宮是全台灣歷史最老、資格最資深的媽祖廟！四百多年前明朝將軍沈有容在澎湖勸退荷蘭艦隊後，還留下一塊台灣現存最古早的石碑「沈有容諭退紅毛番韋麻郎等」，現在就珍藏在廟裡面呢！",
+    "funFact": "廟裡的媽祖神像原本也是木頭金色，後來特別配合古代皇帝賜封，展現出非常莊嚴古樸的歷史氣息！",
+    "quiz": {
+      "question": "澎湖天后宮珍藏著台灣現存最早的歷史古碑，這塊碑記錄了哪位將軍的事蹟？",
+      "options": [
+        "沈有容勸退荷蘭人",
+        "鄭成功收復台南",
+        "施琅登陸鹿港"
+      ],
+      "answer": 0,
+      "explain": "明萬曆三十二年（1604年）沈有容至澎湖勸退荷蘭人韋麻郎，所立石碑至今仍保存在澎湖天后宮清風閣內。"
+    },
+    "adultHistory": "創廟早於明萬曆三十二年（1604年）前，為台灣文獻可考歷史最悠久之媽祖廟。正殿後方珍藏「沈有容諭退紅毛番韋麻郎等」古碑，為台澎最早石碑史料；廟體經大正年間大木匠師藍木等名匠重修，現為國定古蹟。",
+    "officialUrl": "https://xn--fiq22cfvl4wtl3a.com/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E5%A4%A9%E5%90%8E%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1754945",
+    "displayName": "浯島城隍廟",
+    "county": "金門縣",
+    "tier": 1,
+    "deityCat": "chenghuang",
+    "foundedYear": 1680,
+    "foundedLabel": "清康熙十九年（1680年）",
+    "heritageLevel": "國家重要民俗",
+    "kidStory": "「金門迎城隍」是金門一年一度最盛大的傳統節慶！三百多年前城隍爺搬家到金城鎮後埔，每年農曆四月十二這天，全金門的人都會扛起超酷的「蜈蚣座」長龍和神轎一起上街慶祝，小朋友還能坐在蜈蚣座上當小神童呢！",
+    "funFact": "金門迎城隍的真人「蜈蚣座」曾創下金氏世界紀錄最長人力扛抬紀錄，由上百位小朋友坐在長木板上巡遊！",
+    "quiz": {
+      "question": "每年農曆四月十二金門「迎城隍」祭典中，最受小朋友歡迎的特色陣頭是什麼？",
+      "options": [
+        "可以讓小朋友坐上去扮演古人的「人力蜈蚣座」",
+        "水牛賽跑",
+        "空中風箏大戰"
+      ],
+      "answer": 0,
+      "explain": "金門迎城隍保留傳統人力抬扛的「妝人蜈蚣座」，由孩童裝扮成神話人物端坐座上巡街賜福。"
+    },
+    "adultHistory": "清康熙十九年（1680年）隨金門鎮總兵陳龍將駐地由金門城遷至後浦而分香設立，為金門最核心的公廟。「金門迎城隍」（農曆四月十二遷治紀念日）融合閩南傳統鼓吹、蜈蚣座與輦轎文化，2013年登錄為國家重要民俗。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%B9%AE%E5%B3%B6%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1769401",
+    "displayName": "馬祖境天后宮",
+    "county": "連江縣",
+    "tier": 1,
+    "deityCat": "mazu",
+    "foundedYear": 1800,
+    "foundedLabel": "清嘉慶年間（約1800年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "你知道「馬祖」這個地名是從哪裡來的嗎？相傳一千年前媽祖林默娘救父投海後，遺體漂流到南竿馬港沙灘上，當地漁民把她安葬在現在的廟殿裡，從此這座島嶼就因為媽祖而叫作「馬祖」了！",
+    "funFact": "走進馬祖境天后宮大殿正中央，可以看到地上有一座用玻璃保護的「媽祖靈穴」石棺喔！",
+    "quiz": {
+      "question": "馬祖境天后宮大殿正中央地面上，保存著什麼與地名由來相關的傳奇遺跡？",
+      "options": [
+        "傳說中的媽祖靈穴石棺",
+        "海底火山口",
+        "宋代銅炮"
+      ],
+      "answer": 0,
+      "explain": "廟殿正中地板下的石棺被視為媽祖羽化昇天後的「媽祖靈穴」，也是「馬祖」地名最重要的由來。"
+    },
+    "adultHistory": "又稱馬港天后宮，相傳清嘉慶年間即建廟，1943年整修、2002年重建完工為現今宮殿風貌。廟內供奉「媽祖靈穴」石棺，見證閩東馬祖列島與媽祖信仰千年淵源，為連江縣最具代表性宗教聖地。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%A5%96%E5%A2%83%E5%A4%A9%E5%90%8E%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748975",
+    "displayName": "台北霞海城隍廟",
+    "county": "臺北市",
+    "tier": 2,
+    "deityCat": "chenghuang",
+    "foundedYear": 1859,
+    "foundedLabel": "清咸豐九年（1859年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "位在迪化街上的台北霞海城隍廟雖然小小一間，香火卻旺到全世界都認識！這裡不只供奉保佑正義的城隍爺，旁邊的月下老人更是超有名氣，每天都有來自世界各地的旅客來這裡喝免費的平安茶、求紅線祈求好人緣呢！",
+    "funFact": "這座廟只有四十幾坪大，卻同時供奉了六百多尊神像，是密度超高的神奇小廟！",
+    "quiz": {
+      "question": "台北霞海城隍廟除了主神城隍爺之外，哪一位神明特別受國內外年輕旅客歡迎？",
+      "options": [
+        "月下老人",
+        "齊天大聖",
+        "神農大帝"
+      ],
+      "answer": 0,
+      "explain": "台北霞海城隍廟陪祀的月下老人靈驗口碑遠播海內外，成為迪化街最具代表性的文化風景。"
+    },
+    "adultHistory": "由泉州同安下泰鄉移民奉霞海城隍金身於咸豐六年（1856年）倡建、咸豐九年（1859年）於大稻埕落成。見證頂下郊拚後大稻埕茶業商業興盛史，農曆五月十三迎城隍與現代月老信仰皆享譽國際，現為台北市定古蹟。",
+    "officialUrl": "http://www.tpecitygod.org/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E9%9C%9E%E6%B5%B7%E5%9F%8E%E9%9A%8D%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1753162",
+    "displayName": "大龍峒保安宮",
+    "county": "臺北市",
+    "tier": 2,
+    "deityCat": "baosheng",
+    "foundedYear": 1742,
+    "foundedLabel": "清乾隆七年（1742年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "大龍峒保安宮供奉著醫術高超的神醫「保生大帝」！最厲害的是它經過超用心又專業的古蹟修復，拿下了聯合國教科文組織亞太文化資產保存獎，廟裡的牆壁上還畫滿了精彩的中華歷史故事壁畫喔！",
+    "funFact": "每年農曆三月保生文化祭都會舉行「保生大帝過火」和「放火獅」儀式，超級震撼！",
+    "quiz": {
+      "question": "大龍峒保安宮曾因為哪一項傑出表現獲得聯合國教科文組織（UNESCO）亞太文化資產獎肯定？",
+      "options": [
+        "精緻嚴謹的古蹟修復工程",
+        "蓋出台北最高的大樓",
+        "舉辦國際美食競賽"
+      ],
+      "answer": 0,
+      "explain": "大龍峒保安宮於2003年榮獲聯合國教科文組織亞太區文物古蹟保護獎榮譽獎，是台灣古蹟修護典範。"
+    },
+    "adultHistory": "清乾隆七年（1742年）由同安移民迎奉白礁慈濟祖宮保生大帝立祠，嘉慶十年（1805年）起歷時二十五年建成三殿大廟。1995至2002年主導之科學修護工程獲UNESCO亞太文化資產保護獎肯定，2018年升格為國定古蹟。",
+    "officialUrl": "https://www.baoan.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%BE%8D%E5%B3%92%E4%BF%9D%E5%AE%89%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1764026",
+    "displayName": "關渡宮",
+    "county": "臺北市",
+    "tier": 2,
+    "deityCat": "mazu",
+    "foundedYear": 1712,
+    "foundedLabel": "清康熙五十一年（1712年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "關渡宮建在淡水河和基隆河交會的小山丘上，是北台灣資格最老的媽祖廟！廟裡還藏著一條好長好漂亮的「古佛洞」，走進去兩邊都是金光閃閃的羅漢雕塑，出口居然可以直接看到淡水河的無敵海景喔！",
+    "funFact": "俗話說「南有北港媽，北有干豆媽」，其中的干豆媽指的就是歷史悠久的關渡宮！",
+    "quiz": {
+      "question": "走進關渡宮著名的「古佛洞」隧道後，出口外面可以看到哪一條河流的美麗風景？",
+      "options": [
+        "淡水河出海口",
+        "濁水溪",
+        "愛河"
+      ],
+      "answer": 0,
+      "explain": "關渡宮坐落於象鼻山麓，古佛洞穿過山腹，出口正對淡水河與觀音山的壯闊景緻。"
+    },
+    "adultHistory": "清康熙五十一年（1712年）由開山大德賴科倡建，初名「靈山廟」，為北台灣歷史最悠久之媽祖廟，昔與北港朝天宮、鹿港天后宮並稱。廟後古佛洞與財神洞為戰後擴建之特色宗教文化隧道景觀。",
+    "officialUrl": "https://www.kuantutemple.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E9%97%9C%E6%B8%A1%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1758056",
+    "displayName": "艋舺青山宮",
+    "county": "臺北市",
+    "tier": 2,
+    "deityCat": "folk",
+    "foundedYear": 1856,
+    "foundedLabel": "清咸豐六年（1856年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "一百多年前艋舺發生了大瘟疫，福建惠安的居民請來守護神「靈安尊王」（青山王）驅趕病魔，果然讓疫情平息！每年農曆十月底，青山王都會像夜晚出巡的總司令一樣舉辦超熱鬧的「暗訪」，俗稱艋舺大拜拜！",
+    "funFact": "青山王暗訪時，可以看到穿著古裝的八將團、高大的謝范將軍在夜色中開路巡街喔！",
+    "quiz": {
+      "question": "每年農曆十月底萬華最熱鬧的「艋舺大拜拜」，是在慶祝哪一位神明的聖誕與暗訪巡境？",
+      "options": [
+        "青山王（靈安尊王）",
+        "玉皇大帝",
+        "三太子"
+      ],
+      "answer": 0,
+      "explain": "艋舺青山宮主祀惠安守護神靈安尊王（青山王），每年農曆十月廿至廿三日暗訪與正日遶境並稱艋舺大拜拜。"
+    },
+    "adultHistory": "清咸豐四年（1854年）惠安移民因瘟疫迎靈安尊王來臺鎮境，咸豐六年建廟、九年落成。「艋舺青山宮暗訪暨遶境」為臺北市無形文化資產，與大稻埕霞海城隍祭典、保生文化祭同為台北三大廟會，現為台北市定古蹟。",
+    "officialUrl": "http://monga-qingshan-temple.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%89%8B%E8%88%BA%E9%9D%92%E5%B1%B1%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1766999",
+    "displayName": "木柵指南宮",
+    "county": "臺北市",
+    "tier": 2,
+    "deityCat": "wenchang",
+    "foundedYear": 1890,
+    "foundedLabel": "清光緒十六年（1890年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "木柵指南宮建在貓空山坡上，供奉八仙之一的大劍仙呂洞賓（孚佑帝君）！大家可以從山下爬上有一千多級的石階，或者直接搭超酷的貓空纜車直達指南宮站，還能俯瞰整個台北盆地與101大樓呢！",
+    "funFact": "民間常開玩笑說情侶去指南宮會被拆散，其實是說呂洞賓會幫忙考驗並斬斷不好的爛桃花、保護真正的良緣喔！",
+    "quiz": {
+      "question": "木柵指南宮主祀的是民間傳說「八仙」裡的哪一位神仙？",
+      "options": [
+        "呂洞賓（孚佑帝君）",
+        "鐵拐李",
+        "何仙姑"
+      ],
+      "answer": 0,
+      "explain": "指南宮主祀孚佑帝君呂洞賓，亦為五文昌之一，為台灣道教與儒宗神教重要聖地。"
+    },
+    "adultHistory": "清光緒八年（1882年）分靈艋舺玉清齋香火，光緒十六年（1890年）於猴山坑建廟，日治時期擴建竹柏參道與純陽寶殿，成為融合儒道釋三教的北台灣名山道觀，現可搭乘貓空纜車直抵後山。",
+    "officialUrl": "https://www.ztlot.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E6%9F%B5%E6%8C%87%E5%8D%97%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1754430",
+    "displayName": "林口竹林山觀音寺",
+    "county": "新北市",
+    "tier": 2,
+    "deityCat": "guanyin",
+    "foundedYear": 1801,
+    "foundedLabel": "清嘉慶六年（1801年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "林口竹林山觀音寺是一位有著十八隻手臂的「十八手觀音菩薩」的聖地！這座廟最特別的地方是旁邊還有一座超大的中式古典公園，每年春天櫻花盛開的時候，整片粉紅花海配著金色琉璃瓦屋頂，美得像一幅畫！",
+    "funFact": "「竹林山」三個字是取自蘆竹、林口、龜山三個地方各一個字合起來的名字喔！",
+    "quiz": {
+      "question": "「竹林山觀音寺」這個特別的名字，是哪三個地區合起來取字的？",
+      "options": [
+        "蘆竹、林口、龜山",
+        "新竹、大林、岡山",
+        "竹山、員林、松山"
+      ],
+      "answer": 0,
+      "explain": "清代十八手觀音由蘆竹、林口、龜山三地信眾輪流奉祀，建廟時遂合三地地名各取一字名為「竹林山」。"
+    },
+    "adultHistory": "清嘉慶六年（1801年）迎奉福建晉江安海龍山寺十八手觀音分靈，由桃竹北三鄉九大坪位輪祀。1939年建寺於林口，2012年歷經十二年重建完工為現今宏偉的台灣檜木與青斗石傳統廟殿，被列為臺灣宗教百景。",
+    "officialUrl": "https://www.zlskyt.com.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E6%9E%97%E5%B1%B1%E8%A7%80%E9%9F%B3%E5%AF%BA",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1768712",
+    "displayName": "三重先嗇宮",
+    "county": "新北市",
+    "tier": 2,
+    "deityCat": "shennong",
+    "foundedYear": 1755,
+    "foundedLabel": "清乾隆二十年（1755年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "三重先嗇宮以前叫做「五穀王廟」，裡面供奉著幫助大家種田豐收的神農大帝！有趣的是，先嗇宮的大殿兩邊裝飾著兩位不同大師做的「對場作」，就像兩位超級藝術家在同一間廟裡比賽誰雕得比較帥一樣精彩！",
+    "funFact": "捷運「先嗇宮站」就是以這座兩百六十多年歷史的古蹟老廟命名的喔！",
+    "quiz": {
+      "question": "三重先嗇宮昔日又被當地人稱作什麼廟，且捷運站也以它命名？",
+      "options": [
+        "五穀王廟（先嗇宮）",
+        "龍王廟",
+        "火神廟"
+      ],
+      "answer": 0,
+      "explain": "先嗇宮主祀神農大帝（五穀先帝），昔稱「五穀王廟」，是三重地區歷史最悠久的市定古蹟。"
+    },
+    "adultHistory": "清乾隆二十年（1755年）初建於新莊頭前，道光年間遷建三重五穀王現址。1925年重修時延請陳應彬與吳海同兩派匠師進行「對場作」，並保存多件精彩交趾陶與彩繪，現為新北市定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%B8%89%E9%87%8D%E5%85%88%E5%97%87%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1773628",
+    "displayName": "萬里情月老廟",
+    "county": "新北市",
+    "tier": 2,
+    "deityCat": "yuelao",
+    "foundedYear": 2014,
+    "foundedLabel": "民國一〇三年（2014年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "萬里情月老廟是全台灣少數專門為月下老人打造的主廟！廟宇外觀超級可愛，裡面還有個巨大的郵筒「愛神郵局」，大家可以把對好朋友或家人的祝福寫在明信片上投進去，祈求每個人都能擁有幸福的好人緣！",
+    "funFact": "這裡的祈福道具超有創意，連擲筊都是可愛的粉紅色愛心形狀呢！",
+    "quiz": {
+      "question": "在萬里情月老廟裡，大家最喜歡用什麼創意設施寄出幸福祝福？",
+      "options": [
+        "愛神郵局郵筒與愛心形狀擲筊",
+        "紙飛機發射台",
+        "海底漂流瓶"
+      ],
+      "answer": 0,
+      "explain": "萬里情月老廟設有特色「愛神郵局」與心型擲筊等現代文創祈福體驗，吸引許多年輕旅客造訪。"
+    },
+    "adultHistory": "由鄰近金山財神廟管理團隊歷時三年籌建，於2014年底落成啟用，是北台灣少見以月下老人為主祀的現代文化創意寺廟，並陪祀和合二仙與送子觀音等神祇。",
+    "officialUrl": "https://www.wanlimatchmaker.com/",
+    "wikiUrl": "",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1749893",
+    "displayName": "淡水清水巖",
+    "county": "新北市",
+    "tier": 2,
+    "deityCat": "qingshui",
+    "foundedYear": 1937,
+    "foundedLabel": "日治昭和十二年（1937年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "淡水清水巖供奉的「落鼻祖師」可是淡水人的超級保護神！相傳中法戰爭法軍打到淡水時，祖師爺曾顯靈幫忙趕跑敵人。每年農曆五月「淡水大拜拜」時，整座淡水老街鑼鼓喧天，比過年還要熱鬧呢！",
+    "funFact": "廟裡的「蓬萊老祖」神像會跟著淡水、三峽和萬華輪流做客，是北台灣安溪人共同的寶貝！",
+    "quiz": {
+      "question": "每年農曆五月初五、初六熱鬧登場的「淡水大拜拜」，是為了慶祝哪座古廟的遶境盛會？",
+      "options": [
+        "淡水清水巖（落鼻祖師）",
+        "淡水紅毛城",
+        "漁人碼頭情人橋"
+      ],
+      "answer": 0,
+      "explain": "淡水清水巖祖師公每年農曆五月初五暗訪、初六日巡，與端午節相連成為盛大的「淡水大拜拜」。"
+    },
+    "adultHistory": "清咸豐年間迎奉蓬萊老祖輪祀淡水，1932年動工建廟、1937年完工，並於廟中保有日治時期知名匠師洪坤福交趾陶與郭塔石雕作品。其「淡水清水巖清水祖師遶境」為新北市無形文化資產，廟體亦為市定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%B7%A1%E6%B0%B4%E6%B8%85%E6%B0%B4%E5%B7%96",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1747757",
+    "displayName": "基隆奠濟宮",
+    "county": "基隆市",
+    "tier": 2,
+    "deityCat": "pioneer",
+    "foundedYear": 1875,
+    "foundedLabel": "清光緒元年（1875年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "來到大家最愛吃的「基隆廟口夜市」，你知道裡面說的「廟口」是指哪一間廟嗎？就是奉祀開漳聖王的基隆奠濟宮！吃著鼎邊趖和泡泡冰的時候，別忘了抬頭看看這座守護基隆夜市一百多年的莊嚴古廟喔！",
+    "funFact": "基隆廟口夜市最著名的鼎邊趖老店，以前就是從奠濟宮廟埕前擺攤起家的！",
+    "quiz": {
+      "question": "著名的「基隆廟口夜市」，指的就是哪一座主祀開漳聖王的廟宇門口？",
+      "options": [
+        "基隆奠濟宮",
+        "基隆火車站",
+        "和平島天顯宮"
+      ],
+      "answer": 0,
+      "explain": "基隆廟口夜市得名於清光緒元年建成的基隆奠濟宮，早期攤販聚集在廟埕周圍進而發展成全台著名夜市。"
+    },
+    "adultHistory": "清同治十三年（1874年）由板橋林家及地方仕紳捐地興建，光緒元年（1875年）完工，主祀開漳聖王。與慶安宮、基隆城隍廟合稱「基隆三大廟」，廟前周邊發展成聞名全台的基隆廟口夜市。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E9%9A%86%E5%A5%A0%E6%BF%9F%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1759346",
+    "displayName": "大溪普濟堂",
+    "county": "桃園市",
+    "tier": 2,
+    "deityCat": "guandi",
+    "foundedYear": 1902,
+    "foundedLabel": "日治明治三十五年（1902年）",
+    "heritageLevel": "無形文化資產（民俗）",
+    "kidStory": "每年農曆六月廿四關聖帝君生日時，整個桃園大溪老街都會陷入瘋狂慶祝，甚至被大家稱作「大溪人的第二個過年」！普濟堂號召全鎮幾十個神將社團一起出動，威風的「大溪大仙尪」走上老街，超熱鬧又超感動！",
+    "funFact": "大溪因為木工很厲害，連神將「大仙尪」的木雕神態與服裝都做得特別精緻帥氣！",
+    "quiz": {
+      "question": "每年農曆六月廿四因為熱鬧程度媲美過年，被稱為「大溪人的第二個過年」的祭典是哪位神明的聖誕？",
+      "options": [
+        "關聖帝君（大溪普濟堂）",
+        "福德正神",
+        "天上聖母"
+      ],
+      "answer": 0,
+      "explain": "大溪普濟堂關聖帝君聖誕繞境已有百年歷史，當地超過三十個社團共同迎神，被譽為「大溪人的第二個過年」。"
+    },
+    "adultHistory": "1902年由大溪仕紳江序益等人建堂奉祀關聖帝君，逐步凝聚大溪各行各業成立社頭組織（如共義團、同人社等）。「大溪普濟堂關聖帝君聖誕慶典暨遶境儀式」已登錄為桃園市重要無形文化資產。",
+    "officialUrl": "https://pujitang.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%BA%AA%E6%99%AE%E6%BF%9F%E5%A0%82",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1752256",
+    "displayName": "桃園護國宮",
+    "county": "桃園市",
+    "tier": 2,
+    "deityCat": "nezha",
+    "foundedYear": 1977,
+    "foundedLabel": "民國六十六年（1977年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "桃園護國宮是北台灣規模最大的哪吒三太子廟！每年農曆九月三太子生日前後，廟裡都會舉辦超特別的「太子忠孝文化季」夜間出巡活動，沿途還會用好多可愛小玩具和小點心跟小朋友結緣呢！",
+    "funFact": "這座廟裡供奉的鎮殿泥塑三太子神像相當高大莊嚴，也是許多電音三太子團朝聖的基地！",
+    "quiz": {
+      "question": "桃園護國宮每年農曆九月都會舉辦哪一項深具人氣的夜間文化繞境活動？",
+      "options": [
+        "太子忠孝文化季（太子爺夜巡）",
+        "海上龍舟競渡",
+        "高山賞雪節"
+      ],
+      "answer": 0,
+      "explain": "桃園護國宮每年舉辦「太子忠孝文化季」五天四夜暗訪巡境，為北台灣極具規模的太子爺慶典。"
+    },
+    "adultHistory": "1977年創立於桃園民安路，1992年遷建至國際路現址、2010年新廟大殿落成安座，主祀中壇元帥哪吒三太子。以結合公益與夜巡繞境文化著稱，為北台灣重要太子爺信仰重鎮。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%A1%83%E5%9C%92%E8%AD%B7%E5%9C%8B%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1747190",
+    "displayName": "新竹天公壇",
+    "county": "新竹市",
+    "tier": 2,
+    "deityCat": "yuhuang",
+    "foundedYear": 1851,
+    "foundedLabel": "清咸豐元年（1851年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "新竹天公壇是新竹人拜「天公伯」（玉皇大帝）的總司令部！早年大家輪流把天公爐請回家供奉，後來才合建這座大廟。廟前還有一對高聳入雲的石雕龍柱和漂亮的公園，正月初八晚上這裡總是被祈福人潮擠得水洩不通！",
+    "funFact": "在還沒蓋成廟宇之前，新竹天公壇其實靠著一個傳承下來的「天公神明會」香爐運作了上百年！",
+    "quiz": {
+      "question": "每逢農曆正月初九「天公生」前夜，新竹天公壇主要向哪位神明祝壽？",
+      "options": [
+        "玉皇大帝",
+        "土地公",
+        "月老"
+      ],
+      "answer": 0,
+      "explain": "農曆正月初九為玉皇大帝聖誕（天公生），新竹天公壇在初八深夜即湧入大量市民祭天祝壽。"
+    },
+    "adultHistory": "源自清乾隆年間竹塹地區「天公會」輪祀組織，咸豐元年（1851年）購地建壇奉祀玉皇大帝（又稱金闕殿），為新竹極具指標性的天公廟，與客雅溪畔公園連成在地文化休閒地景。",
+    "officialUrl": "https://www.tiangong.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E5%A4%A9%E5%85%AC%E5%A3%87",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748934",
+    "displayName": "竹南五穀宮",
+    "county": "苗栗縣",
+    "tier": 2,
+    "deityCat": "shennong",
+    "foundedYear": 1739,
+    "foundedLabel": "清乾隆四年（1739年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "苗栗竹南五穀宮是當地歷史最悠久的廟宇之一！最醒目的就是廟頂後面矗立著一尊超巨大的「神農大帝」神像，高將近四十六公尺，手上抓著金黃色的大稻穗，不管搭火車經過還是從高速公路看過去都能一眼認出來呢！",
+    "funFact": "這尊巨型神農大帝像底座還兼作圖書館與文化展示空間，讓祈福和讀書結合在一起！",
+    "quiz": {
+      "question": "竹南五穀宮屋頂上方佇立的巨大神農大帝神像，手上拿著什麼農作物？",
+      "options": [
+        "金黃色的稻穗",
+        "一把大吉他",
+        "一顆籃球"
+      ],
+      "answer": 0,
+      "explain": "神農大帝是農業守護神，竹南五穀宮的巨型神像手持黃金稻穗，成為竹南顯著地標。"
+    },
+    "adultHistory": "清乾隆四年（1739年）建祠，嘉慶年間擴建，主祀神農大帝（五穀先帝），為苗栗中港溪流域早期漢番拓墾與閩客交融的重要信仰基地。戰後興建高達一百五十六台尺的神農大帝巨像聞名全國。",
+    "officialUrl": "https://www.wugugong.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E5%8D%97%E4%BA%94%E7%A9%80%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1759134",
+    "displayName": "旱溪樂成宮",
+    "county": "臺中市",
+    "tier": 2,
+    "deityCat": "mazu",
+    "foundedYear": 1753,
+    "foundedLabel": "清乾隆十八年（1753年）",
+    "heritageLevel": "市定古蹟",
+    "kidStory": "台中東區的旱溪樂成宮已經有兩百七十多歲了，大家稱呼這裡的媽祖為「旱溪媽祖」！每年農曆三月初一開始，旱溪媽祖都會出發繞行大屯區十八個庄頭長達二十二天；而且這裡的月老殿也超受歡迎，還常舉辦聯誼活動呢！",
+    "funFact": "「旱溪媽祖遶境十八庄」是全台灣遶境天數數一數二長的傳統媽祖進香活動喔！",
+    "quiz": {
+      "question": "台中旱溪樂成宮每年農曆三月舉行的「遶境十八庄」活動，大約會連續進行幾天？",
+      "options": [
+        "二十二天（超過三週）",
+        "半天",
+        "三天兩夜"
+      ],
+      "answer": 0,
+      "explain": "「旱溪媽祖遶境十八庄」自農曆三月初一起連續二十二天巡境大台中十八庄，已被登錄為國家重要民俗。"
+    },
+    "adultHistory": "清乾隆十八年（1753年）由林大發奉湄洲媽祖香火草創，1920年代擴建完成現存三進格局。保存百年陳應彬系木架構與古匾，「旱溪媽祖遶境十八庄」為國家重要民俗，廟體為臺中市定古蹟。",
+    "officialUrl": "https://www.lecheng.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%87%BA%E4%B8%AD%E6%A8%82%E6%88%90%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1756430",
+    "displayName": "清水紫雲巖",
+    "county": "臺中市",
+    "tier": 2,
+    "deityCat": "guanyin",
+    "foundedYear": 1662,
+    "foundedLabel": "清康熙元年（1662年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "台中清水區最有名氣的觀音廟就是「紫雲巖」，當地人都親切地叫它「觀音亭」！這座廟依著鰲峰山山坡而建，從康熙年間就有傳說流傳至今，門口的紫雲巖粉圓冰和米糕更是大家逛完廟宇後絕對不能錯過的在地美味！",
+    "funFact": "清水紫雲巖是全台灣供奉觀世音菩薩的寺廟中規模最大、歷史最久遠的名剎之一！",
+    "quiz": {
+      "question": "台中海線居民習慣把清水的「紫雲巖」稱作什麼亭？",
+      "options": [
+        "觀音亭",
+        "太陽亭",
+        "風車亭"
+      ],
+      "answer": 0,
+      "explain": "紫雲巖主祀觀世音菩薩，自清代建廟以來當地習慣稱呼為「清水觀音亭」。"
+    },
+    "adultHistory": "相傳創於清康熙元年（1662年），乾隆十五年（1750年）正式建廟，為大台中海線地區最重要的觀音信仰中心。依鰲峰山麓而建，保存「乾隆四十三年的古碑」等珍貴史料。",
+    "officialUrl": "http://www.tzuyunyen.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E7%B4%AB%E9%9B%B2%E5%B7%96",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1770113",
+    "displayName": "彰化八卦山大佛寺",
+    "county": "彰化縣",
+    "tier": 2,
+    "deityCat": "buddha",
+    "foundedYear": 1961,
+    "foundedLabel": "民國五十年（1961年）",
+    "heritageLevel": "縣定歷史建築",
+    "kidStory": "彰化最經典的地標就是站在八卦山頂端、盤腿打坐的黑色巨型大佛！這尊高達二十二公尺的釋迦牟尼佛落成於1961年，以前大佛肚子裡面共有六層樓可以走上去參觀佛陀故事呢，從佛前的觀景台還可以看遍整個彰化平原和火車喔！",
+    "funFact": "八卦山大佛建造當年曾經是全亞洲最高大的室外大佛雕像呢！",
+    "quiz": {
+      "question": "矗立在彰化八卦山頂、陪伴無數台灣人長大的巨型大佛，是哪一位佛祖？",
+      "options": [
+        "釋迦牟尼佛",
+        "彌勒佛",
+        "濟公活佛"
+      ],
+      "answer": 0,
+      "explain": "彰化八卦山大佛寺前的大佛為盤腿而坐的釋迦牟尼佛，1961年竣工，現登錄為彰化縣歷史建築。"
+    },
+    "adultHistory": "1956年由民間發起建置、林慶堯設計，歷經八七水災停工後於1961年竣工。大佛採鋼筋混凝土雕塑，總高約二十二公尺，內部原有六層佛傳空間，見證戰後台灣中南部宗教觀光文化，2002年登錄為歷史建築。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%8D%A6%E5%B1%B1%E5%A4%A7%E4%BD%9B%E9%A2%A8%E6%99%AF%E5%8D%80",
+    "fallbackLat": 24.0786,
+    "fallbackLng": 120.5514
+  },
+  {
+    "xmlId": "1753468",
+    "displayName": "鹿港龍山寺",
+    "county": "彰化縣",
+    "tier": 2,
+    "deityCat": "guanyin",
+    "foundedYear": 1647,
+    "foundedLabel": "明永曆元年（1647年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "鹿港龍山寺被建築專家稱為「台灣紫禁城」，是台灣保存最完整的清代古廟！走進戲台抬頭看，有一個像大型彩繪蜘蛛網般盤旋在屋頂的「八卦藻井」，不但在看戲時能幫忙把聲音放大當音響，還完全沒用任何一根鐵釘喔！",
+    "funFact": "鹿港龍山寺的八卦藻井是台灣現存最早且規模最宏大的傳統藻井藝術傑作！",
+    "quiz": {
+      "question": "鹿港龍山寺戲台上方著名的「八卦藻井」，除了裝飾美觀，還有什麼神奇的實用功能？",
+      "options": [
+        "看戲時能產生共鳴放大聲音（天然音響）",
+        "可以當成巨大電風扇吹風",
+        "用來發射煙火"
+      ],
+      "answer": 0,
+      "explain": "八卦藻井結構挑高且向內聚攏，能在傳統戲台演出時有效聚音並產生天然擴音回響。"
+    },
+    "adultHistory": "相傳明末永曆元年（1647年）肇建，康熙二十四年（1685年）擴建，乾隆五十一年（1786年）遷建於現址，嘉慶、道光年間大修成現存三進二院格局。戲台八卦藻井與郭新林彩繪皆屬國寶級工藝，為國定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E9%B9%BF%E6%B8%AF%E9%BE%8D%E5%B1%B1%E5%AF%BA",
+    "fallbackLat": 24.0542,
+    "fallbackLng": 120.4331
+  },
+  {
+    "xmlId": "1770853",
+    "displayName": "彰化元清觀",
+    "county": "彰化縣",
+    "tier": 2,
+    "deityCat": "yuhuang",
+    "foundedYear": 1763,
+    "foundedLabel": "清乾隆二十八年（1763年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "彰化元清觀是全台灣唯一被指定為「國定古蹟」的玉皇大帝廟宇，彰化人都親切叫它「天公壇」！兩百六十多年前泉州移民集資在彰化市中心蓋了這座大廟，裡面至今還保留著清代精美的木雕、石獅和古色古香的牌坊風格！",
+    "funFact": "因為這座廟蓋在街道旁，大門口沒有太寬的廣場，所以古建築師巧妙設計出很精緻的四進長型空間！",
+    "quiz": {
+      "question": "彰化元清觀主祀玉皇大帝，它擁有哪一項全台少見的最高等級文資頭銜？",
+      "options": [
+        "國定古蹟",
+        "國家森林遊樂區",
+        "世界最長吊橋"
+      ],
+      "answer": 0,
+      "explain": "彰化元清觀創於1763年，是全台唯一列為國定古蹟的清代天公壇（玉皇上帝廟）。"
+    },
+    "adultHistory": "清乾隆二十八年（1763年）由泉州溫陵人募建，為台灣清代少見直接奉祀玉皇上帝的「觀」級大型道觀。雖曾於2006年遭遇祝融，經嚴謹古蹟修復後恢復清代建築與彩繪風貌，現為國定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%B8%85%E8%A7%80",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1773153",
+    "displayName": "松柏嶺受天宮",
+    "county": "南投縣",
+    "tier": 2,
+    "deityCat": "xuantian",
+    "foundedYear": 1657,
+    "foundedLabel": "清順治十四年（1657年）",
+    "heritageLevel": "國家重要民俗",
+    "kidStory": "位在南投名間茶鄉的松柏嶺受天宮，是全台灣最重要的玄天上帝（上帝公）進香聖地！每年農曆三月三日玄天上帝生日前後，來自全國各地的進香團把茶園山頭擠得滿滿滿，還有超神奇的蛇群傳說—大家常看到「帝爺公蛇」在廟裡悠哉散步呢！",
+    "funFact": "受天宮流傳「米糕桃」習俗，過年期間還會打造重達上萬台斤的巨型米糕桃分送大家吃平安！",
+    "quiz": {
+      "question": "在松柏嶺受天宮裡，大家有時會看到什麼動物出現且完全不咬人，被稱作「帝爺公的部下」？",
+      "options": [
+        "蛇（俗稱帝爺公蛇）",
+        "北極熊",
+        "袋鼠"
+      ],
+      "answer": 0,
+      "explain": "玄天上帝腳踩龜蛇二將，受天宮週邊常有大頭蛇等無毒蛇出現於神龕附近，信眾親切稱為「帝爺公蛇」。"
+    },
+    "adultHistory": "1657年先民攜武當山香火來臺，1681年立祠、1737年建廟，分靈廟宇遍及全台。每年農曆正月初一起至三月初三的進香期為中台灣最重要宗教盛會之一，「松柏嶺受天宮玄天上帝香期」列為重要民俗文化資產。",
+    "officialUrl": "https://www.shoutian-temple.com/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%9D%BE%E6%9F%8F%E5%B6%BA%E5%8F%97%E5%A4%A9%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1764989",
+    "displayName": "日月潭文武廟",
+    "county": "南投縣",
+    "tier": 2,
+    "deityCat": "guandi",
+    "foundedYear": 1938,
+    "foundedLabel": "日治昭和十三年（1938年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "緊鄰日月潭畔的文武廟氣勢超級雄偉，裡面既拜武聖關公、也拜至聖先師孔子！廟門前有一條很有趣的「年梯步道」，共有三百六十六階代表一年每一天，大家都能在石階上找到自己生日的那一階拍照打卡喔！",
+    "funFact": "日治時期因建造水庫把湖水抬高，才把原本湖邊兩間小廟合併搬到山腰上變成今天的文武廟！",
+    "quiz": {
+      "question": "日月潭文武廟前方有趣的「年梯步道」，一共有多少個台階讓人尋找自己的生日？",
+      "options": [
+        "三百六十六階（包含閏年2月29日）",
+        "一百階",
+        "一千階"
+      ],
+      "answer": 0,
+      "explain": "文武廟年梯步道全長三百六十六階，每一階都刻有日期與當天歷史名人，讓遊客尋找專屬的生日階。"
+    },
+    "adultHistory": "日治時期因興建日月潭水力發電工程致使湖水淹沒區擴大，遂於1934年將水社「龍鳳宮」與卜吉社「益化堂」合併遷建，1938年竣工，1969年依北朝宮殿式規格重建。同時奉祀關聖帝君、岳武穆王與孔子。",
+    "officialUrl": "https://www.wenwu.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%88%E6%BD%AD%E6%96%87%E6%AD%A6%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748447",
+    "displayName": "中台禪寺",
+    "county": "南投縣",
+    "tier": 2,
+    "deityCat": "buddha",
+    "foundedYear": 2001,
+    "foundedLabel": "民國九十年（2001年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "南投埔里的中台禪寺遠看就像一棟超有科技感與現代感的金色城堡！這座由名建築師李祖原（也是台北101建築師喔！）設計的寺廟高達一百三十六公尺，裡面不用傳統紅瓦，而是結合現代工程與蓮花佛像設計，超酷！",
+    "funFact": "中台禪寺曾獲得台灣建築獎，旁邊的中台世界博物館還收藏了好多珍貴的古代佛像文物！",
+    "quiz": {
+      "question": "中台禪寺壯觀的現代建築，是由設計過哪一座台北知名地標的建築師李祖原操刀的？",
+      "options": [
+        "台北101大樓",
+        "台北小巨蛋",
+        "台北車站"
+      ],
+      "answer": 0,
+      "explain": "中台禪寺由台北101建築師李祖原設計，於2001年落成，展現摩登與莊嚴並存的現代佛教建築美學。"
+    },
+    "adultHistory": "由惟覺安公老和尚開創、李祖原建築師設計，1994年動土、2001年落成啟用。融合佛教修證義理與現代建築結構，樓高三十七層、高一百三十六公尺，曾獲2002年台灣建築獎，是台灣四大佛教山頭之一。",
+    "officialUrl": "https://www.ctworld.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8F%B0%E7%A6%AA%E5%AF%BA",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1766992",
+    "displayName": "日月潭龍鳳宮",
+    "county": "南投縣",
+    "tier": 2,
+    "deityCat": "yuelao",
+    "foundedYear": 1934,
+    "foundedLabel": "日治昭和九年（1934年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "日月潭龍鳳宮除了主祀保佑山林開墾的慚愧祖師，還擁有全台灣風景最浪漫的「月下老人祠」！以前月老原本住在湖心拉魯島上，921大地震後才搬來龍鳳宮旁邊看湖景，吸引超多國內外遊客特地來求紅線！",
+    "funFact": "站在龍鳳宮廟埕前就可以眺望日月潭碧綠湖水，是全台灣景觀最美的一座月老祠喔！",
+    "quiz": {
+      "question": "日月潭龍鳳宮的月下老人神像，在921大地震之前原本安奉在湖中哪座小島上？",
+      "options": [
+        "拉魯島（舊稱光華島）",
+        "龜山島",
+        "綠島"
+      ],
+      "answer": 0,
+      "explain": "日月潭月下老人原安奉於湖心拉魯島，1999年921大地震後才遷奉至水社旁的龍鳳宮。"
+    },
+    "adultHistory": "原位於日月潭舊水社聚落，1934年因興建日月潭水力發電工程遷建至現址，主祀慚愧祖師。1999年921大地震後，原奉於拉魯島的月下老人祠移祀至此，使龍鳳宮成為中台灣極負盛名的月老聖地。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%88%E6%BD%AD%E9%BE%8D%E9%B3%B3%E5%AE%AE",
+    "fallbackLat": 23.8669,
+    "fallbackLng": 120.9056
+  },
+  {
+    "xmlId": "1756525",
+    "displayName": "北港武德宮",
+    "county": "雲林縣",
+    "tier": 2,
+    "deityCat": "folk",
+    "foundedYear": 1970,
+    "foundedLabel": "民國五十九年（1970年）",
+    "heritageLevel": "縣定民俗（文化資產）",
+    "kidStory": "北港武德宮是全台灣「五路武財神」的開基老祖廟！廟裡有個比好幾層樓還高大的巨大「天庫金爐」，而且還有隻超有福氣的黑虎將軍，大家來拜財神爺時總會摸摸聚寶盆，希望能像武財神一樣聰明理財又大方助人！",
+    "funFact": "武德宮還蓋了超漂亮的文創咖啡廳「樂咖啡」和五星級香客大樓「三學舍」，超像現代美術館！",
+    "quiz": {
+      "question": "北港武德宮在台灣民間信仰中，是哪一位神明的開基祖廟？",
+      "options": [
+        "五路武財神（趙公明）",
+        "七星娘娘",
+        "灶王爺"
+      ],
+      "answer": 0,
+      "explain": "北港武德宮主祀天官武財神趙公明，是台灣五路財神信仰的開基祖廟，全臺分靈眾多。"
+    },
+    "adultHistory": "溯源清道光年間渡海之神尊香火，1970年由陳茂霖創設「武德宮」，1980年遷建華勝路現址。以傳統扶鸞儀典文化著稱（2025年列雲林縣無形文化資產），近年更結合設計美學開創現代文創廟宇典範。",
+    "officialUrl": "https://www.wude.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B8%AF%E6%AD%A6%E5%BE%B7%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1751342",
+    "displayName": "馬鳴山鎮安宮",
+    "county": "雲林縣",
+    "tier": 2,
+    "deityCat": "wangye",
+    "foundedYear": 1662,
+    "foundedLabel": "清康熙元年（1662年）",
+    "heritageLevel": "國家重要民俗",
+    "kidStory": "雲林褒忠馬鳴山鎮安宮每年元宵節都會舉辦一場超級盛大、全村一起請客吃飯的「吃飯擔」活動！當地居民會把熱騰騰的油飯、羊肉湯挑到田野裡，讓全台灣各地來的十幾萬遊客免費吃飽喝足，分享平安和人情味！",
+    "funFact": "馬鳴山鎮安宮旁邊還有一座超好玩的「五年千歲公園」，裡面有七十三個彎彎曲曲的景觀迷宮喔！",
+    "quiz": {
+      "question": "馬鳴山鎮安宮每年元宵節最溫暖、獲得國家重要民俗肯定的特色活動是什麼？",
+      "options": [
+        "萬人吃飯擔（全庄挑擔請客吃油飯）",
+        "丟水球比賽",
+        "攀岩大賽"
+      ],
+      "answer": 0,
+      "explain": "「馬鳴山五年千歲吃飯擔」源自清代祈求消災除疫的平安餐習俗，現為雲林極具人情味的國家重要民俗。"
+    },
+    "adultHistory": "創於清康熙元年（1662年），為台灣「五年千歲」（張、徐、侯、耿、吳、何、薛、封、趙、譚、盧、羅十二位千歲）信仰總廟。「馬鳴山五年千歲大科」與元宵「吃飯擔」已列為國家重要民俗，展現高度跨鄉鎮聯庄組織力。",
+    "officialUrl": "https://mamingshan.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E9%B3%B4%E5%B1%B1%E9%8E%AE%E5%AE%89%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1752016",
+    "displayName": "嘉義九華山地藏庵",
+    "county": "嘉義市",
+    "tier": 2,
+    "deityCat": "folk",
+    "foundedYear": 1716,
+    "foundedLabel": "清康熙五十五年（1716年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "嘉義九華山地藏庵已經有三百多年的歷史，裡面供奉著慈悲又正義的「地藏王菩薩」！這座廟最厲害的是一座高達七層樓高的「蓮花寶殿」，而且廟方長年用信徒的愛心捐款幫助窮苦家庭和清寒學生，像大善人一樣守護嘉義！",
+    "funFact": "地藏王菩薩許下「地獄不空，誓不成佛」的大願望，是最有毅力和愛心的菩薩代表！",
+    "quiz": {
+      "question": "嘉義九華山地藏庵最著名的建築特色是一座幾層樓高的寶殿？",
+      "options": [
+        "七層蓮花寶殿",
+        "三層竹屋",
+        "地下二十層防空洞"
+      ],
+      "answer": 0,
+      "explain": "嘉義九華山地藏庵於1971年落成七層蓮花寶殿，內部建築雄偉，是嘉義市區著名宗教地標。"
+    },
+    "adultHistory": "明末清初地藏王菩薩聖像隨鄭軍護持來臺，清康熙五十五年（1716年）由北路營守備游崇功募建壇廟。1971年擴建七層蓮花寶殿，長期致力於社會救濟與公益醫療教育，為南台灣重要地藏信仰中心。",
+    "officialUrl": "http://www.cydza.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%98%89%E7%BE%A9%E4%B9%9D%E8%8F%AF%E5%B1%B1%E5%9C%B0%E8%97%8F%E5%BA%B5",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1766177",
+    "displayName": "民雄大士爺廟",
+    "county": "嘉義縣",
+    "tier": 2,
+    "deityCat": "folk",
+    "foundedYear": 1923,
+    "foundedLabel": "日治大正十二年（1923年）",
+    "heritageLevel": "縣定古蹟",
+    "kidStory": "在嘉義民雄有一場和基隆中元祭、屏東搶孤齊名的超級鬼月慶典！主角是長得雖然威武嚇人、其實心地超級善良的「大士爺」（相傳是觀音菩薩變身的喔）。每年農曆七月，大家都會用紙糊出一尊三公尺高的大士爺守護普度！",
+    "funFact": "慶典結束那天晚上，大家會一起「火化昇天」紙糊大士爺，象徵把所有壞運氣都一起帶走！",
+    "quiz": {
+      "question": "民雄大士爺祭典的主角「大士爺」，在民間信仰中常被認為是哪一位慈悲菩薩的化身？",
+      "options": [
+        "觀世音菩薩",
+        "三太子",
+        "文昌帝君"
+      ],
+      "answer": 0,
+      "explain": "相傳大士爺（面燃大士）為觀世音菩薩化現的威猛法相，負責在農曆七月普度期間維護秩序。"
+    },
+    "adultHistory": "相傳源於乾隆年間地方中元普度祭儀，1906年梅山大地震震毀舊廟後，1923年集資合建復廟、1937年完工。「民雄大士爺祭」與基隆中元祭、恆春搶孤、頭城搶孤並稱台灣四大中元祭典，廟體為嘉義縣定古蹟。",
+    "officialUrl": "https://www.minhsiungdashiye.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%B0%91%E9%9B%84%E5%A4%A7%E5%A3%AB%E7%88%BA%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1757189",
+    "displayName": "臺南祀典武廟",
+    "county": "臺南市",
+    "tier": 2,
+    "deityCat": "guandi",
+    "foundedYear": 1663,
+    "foundedLabel": "明永曆十七年（1663年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "就在臺南大天后宮隔壁的祀典武廟，是全台灣歷史最老、官位最高的關公廟！它那長達六十多公尺的壯觀紅色圍牆，配上斜斜落下的夕陽影子，是府城最浪漫的風景；廟裡還藏著一尊專幫大家斬斷壞桃花的拐杖月老喔！",
+    "funFact": "清朝皇帝下令全國都要春秋大祭這座廟，因此全台灣只有它有資格稱為「祀典武廟」！",
+    "quiz": {
+      "question": "臺南祀典武廟外面那一長條經典建築風景，最讓攝影迷與遊客讚嘆的是什麼？",
+      "options": [
+        "長達數十公尺的典雅朱紅色圍牆與山牆",
+        "透明玻璃海底隧道",
+        "旋轉觀景餐廳"
+      ],
+      "answer": 0,
+      "explain": "祀典武廟西側長六十餘公尺的朱紅山牆（俗稱「紅牆」），配襯燕尾脊屋頂，是臺南最具代表性的古蹟畫面。"
+    },
+    "adultHistory": "建於明鄭永曆十七年（1663年），前身為鄭氏宗廟旁關帝廳。清雍正五年（1727年）奉旨列入春秋官方祀典而稱「祀典武廟」，是全台唯一官祀關帝廟。保留明清木構、六十六公尺紅牆與「大丈夫」古匾，現為國定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%87%BA%E5%8D%97%E7%A5%80%E5%85%B8%E6%AD%A6%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1769275",
+    "displayName": "台灣首廟天壇",
+    "county": "臺南市",
+    "tier": 2,
+    "deityCat": "yuhuang",
+    "foundedYear": 1854,
+    "foundedLabel": "清咸豐四年（1854年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "台南天壇有個全台灣超級有名的寶貝，叫作「一字匾」！整塊匾額正中間就只寫著一個大大的「一」字，意思是告訴大家「天道唯一，做人只要一顆誠實善良的心就夠了」，裡面還不放玉皇大帝神像，而是供奉牌位喔！",
+    "funFact": "鄭成功當年登陸台南時，據說就是在這塊高地築壇祭天感謝天公伯保佑的呢！",
+    "quiz": {
+      "question": "台灣首廟天壇（臺南天壇）內最有名的名匾，上面只寫了一個大字，請問是哪一個字？",
+      "options": [
+        "「一」字（一字匾）",
+        "「神」字",
+        "「福」字"
+      ],
+      "answer": 0,
+      "explain": "台南天壇正殿高懸著名的「一字匾」，與竹溪寺「了然世界」、府城隍廟「爾來了」並稱台南三大名匾。"
+    },
+    "adultHistory": "相傳明鄭永曆十五年（1661年）鄭成功於此築壇祭天（稱「天公埕」），清咸豐四年（1854年）官民集資建廟。正殿不塑玉皇上帝金身而立「玉皇上帝聖位」牌，並藏有「一字匾」等府城三大名匾，現為臺南市定古蹟。",
+    "officialUrl": "http://www.tiantan.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BB%9F%E5%A4%A9%E5%A3%87",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1750286",
+    "displayName": "新營太子宮",
+    "county": "臺南市",
+    "tier": 2,
+    "deityCat": "nezha",
+    "foundedYear": 1688,
+    "foundedLabel": "清康熙二十七年（1688年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "台南新營太子宮是全台灣「哪吒三太子」的開基祖廟！早在三百多年前就已經建廟了，現在這座舊廟旁還新建了一座金碧輝煌的大廟，大廟屋頂上有一尊超巨大、腳踩風火輪的青銅太子爺站在上面，遠遠就能看見喔！",
+    "funFact": "因為這間廟太有名了，連當地的里名就直接叫做「太子宮」，郵差送信都看得到！",
+    "quiz": {
+      "question": "台南新營太子宮的大廟屋頂上，站著一尊哪位神明的巨大青銅像當守護神？",
+      "options": [
+        "腳踩風火輪的三太子",
+        "騎赤兔馬的關公",
+        "拿元寶的土地公"
+      ],
+      "answer": 0,
+      "explain": "新營太子宮為台灣三太子（中壇元帥）開基祖廟，新大殿屋頂佇立巨型青銅三太子像，是新營著名地標。"
+    },
+    "adultHistory": "清康熙二十七年（1688年）建土石小廟，前身可追溯至明鄭時期許氏先民奉請來臺之中壇元帥神像。為台灣太子爺信仰總廟，分靈遍及全台與海外，現今保存清代舊廟為臺南市定古蹟，並新建宏偉新廟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%87%9F%E5%A4%AA%E5%AD%90%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1767274",
+    "displayName": "學甲慈濟宮",
+    "county": "臺南市",
+    "tier": 2,
+    "deityCat": "baosheng",
+    "foundedYear": 1701,
+    "foundedLabel": "清康熙四十年（1701年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "台南學甲慈濟宮裡藏著一尊超級老骨董神像—宋代就雕好的八百年「開基保生二大帝」！更厲害的是這座廟有國寶級大師葉王做的彩色「交趾陶」，像精美的彩色小瓷娃娃一樣站在屋簷上，是學甲人的文化驕傲！",
+    "funFact": "每年農曆三月十一日「上白礁」祭典時，大家會走到海邊遙拜福建白礁祖廟，還有真人扛的蜈蚣陣喔！",
+    "quiz": {
+      "question": "學甲慈濟宮保存了清代大師「葉王」的哪一項國寶級傳統廟宇工藝？",
+      "options": [
+        "色彩鮮豔細緻的「交趾陶」作品",
+        "鋼鐵機器人雕刻",
+        "海底珍珠壁畫"
+      ],
+      "answer": 0,
+      "explain": "清代名匠葉王為學甲慈濟宮製作的交趾陶作品被列為中華民國國寶，現珍藏於慈濟宮葉王交趾陶文化館。"
+    },
+    "adultHistory": "清康熙四十年（1701年）建廟，奉祀明鄭軍民迎渡來臺、已有八百餘年歷史的「開基保生二大帝」。廟內珍藏清代交趾陶宗師葉王之國寶作品與謝自南重修建築，每年「學甲上白礁」祭典已列為國家重要民俗，廟體為臺南市定古蹟。",
+    "officialUrl": "http://www.tjg.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%AD%B8%E7%94%B2%E6%85%88%E6%BF%9F%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1769427",
+    "displayName": "下營上帝廟",
+    "county": "臺南市",
+    "tier": 2,
+    "deityCat": "xuantian",
+    "foundedYear": 1661,
+    "foundedLabel": "明永曆十五年（1661年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "台南下營的上帝廟（下營北極殿玄天上帝廟）從鄭成功時代就建立到現在！最特別的是這間廟是整個下營地區的「大公廟」，不分姓氏大家一起守護，廟後面還有一座大公園，香客和小朋友來這裡都能參觀超豐富的文化館喔！",
+    "funFact": "下營上帝廟有個很暖心的傳統：廟裡除了保佑健康，還把盈餘用來發獎學金照顧地方小朋友！",
+    "quiz": {
+      "question": "台南下營上帝廟主祀的是哪一位足踏龜蛇的武將神明？",
+      "options": [
+        "北極玄天上帝",
+        "文昌帝君",
+        "月下老人"
+      ],
+      "answer": 0,
+      "explain": "下營上帝廟全名為「下營北極殿玄天上帝廟」，自明鄭時期創廟以來即是下營區最重要的大公廟。"
+    },
+    "adultHistory": "肇始於明永曆十五年（1661年）明鄭軍民奉迎玄天上帝駐紮屯田，為下營區六姓共祀的傳統大公廟。歷經多次改建成為宏偉南台灣道教重鎮，廟內文化館收藏珍貴碑碣與清代歷史文物。",
+    "officialUrl": "http://www.xygod.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E7%87%9F%E5%8C%97%E6%A5%B5%E6%AE%BF%E7%8E%84%E5%A4%A9%E4%B8%8A%E5%B8%9D%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1761501",
+    "displayName": "左營元帝廟",
+    "county": "高雄市",
+    "tier": 2,
+    "deityCat": "xuantian",
+    "foundedYear": 1666,
+    "foundedLabel": "明永曆二十年（1666年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "來到高雄蓮池潭玩，絕對會被湖面上那尊高達七十二台尺、腳踩大烏龜大蛇的「北極亭玄天上帝」巨像震撼到！走過長長的九曲橋來到水中大佛像底下，可以感受到湖風吹拂，這就是左營元帝廟打造的水中奇景喔！",
+    "funFact": "左營元帝廟前的「北極亭玄天上帝」號稱是全東南亞規模最大的水上神像地標呢！",
+    "quiz": {
+      "question": "高雄蓮池潭湖面上由左營元帝廟興建的超巨大神像「北極亭」，主角是哪一位神明？",
+      "options": [
+        "北極玄天上帝",
+        "福德正神",
+        "釋迦牟尼佛"
+      ],
+      "answer": 0,
+      "explain": "左營元帝廟於蓮池潭水中興建高達七十二台尺的玄天上帝神像（北極亭），成為左營最具代表性風景。"
+    },
+    "adultHistory": "創始於明永曆二十年（1666年），為左營舊城十三公廟之一，歷史逾三百五十年。1995年於鄰近蓮池潭水中完工之「北極亭玄天上帝」水上巨像，與龍虎塔、春秋閣同為高雄著名水岸宗教地標。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E7%87%9F%E5%85%83%E5%B8%9D%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1746821",
+    "displayName": "旗津天后宮",
+    "county": "高雄市",
+    "tier": 2,
+    "deityCat": "mazu",
+    "foundedYear": 1673,
+    "foundedLabel": "明永曆二十七年（1673年）",
+    "heritageLevel": "直轄市定古蹟",
+    "kidStory": "旗津天后宮是高雄市歷史最古老的廟宇，三百五十年前漁民坐船捕魚遇到大風浪漂到旗津，為了感謝媽祖保佑平安上岸而蓋了這座廟！現在廟前面就是熱鬧的旗津海產街和沙灘，拜完媽祖還可以去海邊玩沙看大船喔！",
+    "funFact": "這是高雄市第一座被指定為古蹟的廟宇，廟裡面的屋頂還有立體交趾陶故事可以看！",
+    "quiz": {
+      "question": "高雄市歷史最悠久、第一座被列入古蹟保護的廟宇是哪一間？",
+      "options": [
+        "旗津天后宮",
+        "佛光山佛陀紀念館",
+        "高雄85大樓"
+      ],
+      "answer": 0,
+      "explain": "旗津天后宮創於1673年，為高雄最早媽祖廟，也是高雄市第一座被指定為法定古蹟的寺廟。"
+    },
+    "adultHistory": "明永曆二十七年（1673年）閩南漁民徐阿華等人渡海捕魚遇風登陸旗後沙汕建「媽祖宮」，為高雄最早的廟宇與海洋開發起點。現存建築多為1926年重建風貌，是高雄市定古蹟。",
+    "officialUrl": "https://www.cijinmazu.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%97%97%E6%B4%A5%E5%A4%A9%E5%90%8E%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1749512",
+    "displayName": "車城福安宮",
+    "county": "屏東縣",
+    "tier": 2,
+    "deityCat": "tudigong",
+    "foundedYear": 1662,
+    "foundedLabel": "清康熙元年（1662年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "往墾丁玩的路上都會經過全台灣最大的土地公廟「車城福安宮」！這裡最讓人驚呼連連的就是那座「會自己數鈔票的金爐」—只要把金紙放在爐口，強大的熱氣流就會像吸塵器一樣，一張一張把金紙吸進去，看起來超神奇！",
+    "funFact": "清朝將軍福康安打仗來到車城時也來拜過這裡，乾隆皇帝還賜下「王冠龍袍」給這位土地公穿呢！",
+    "quiz": {
+      "question": "車城福安宮的八角形金爐，被大家稱作「神明點鈔機」，是因為有什麼特別現象？",
+      "options": [
+        "空氣熱對流會把疊好的金紙一張一張自動吸進爐裡",
+        "金爐裡裝有銀行數鈔機器",
+        "會自動吐出銅板"
+      ],
+      "answer": 0,
+      "explain": "車城福安宮八角四層金爐利用煙囪效應形成強勁上升氣流，能將金紙逐張吸入燃燒，被譽為「神明點鈔機」。"
+    },
+    "adultHistory": "清康熙元年（1662年）創設「敬聖亭」，嘉慶年間改名「福安廟」，1980年代重建為六層樓宮殿規模。保有「神明點鈔機」八角金爐與清代福康安石碑史蹟，為台灣與東南亞規模最宏大的土地公廟。",
+    "officialUrl": "https://www.fuang.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%BB%8A%E5%9F%8E%E7%A6%8F%E5%AE%89%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1762580",
+    "displayName": "潮州三山國王廟",
+    "county": "屏東縣",
+    "tier": 2,
+    "deityCat": "pioneer",
+    "foundedYear": 1773,
+    "foundedLabel": "清乾隆三十八年（1773年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "屏東潮州的「三山國王廟」（忠主宮）已經有兩百五十多年歷史，也是潮州這個地名的起源中心喔！從前廣東潮州先民來到屏東開墾，把保護家鄉的三位山神兄弟請到這裡建廟，現在廟前整條街還保留著許多老房子和好吃的冷熱冰！",
+    "funFact": "三山國王是指廣東潮州的「巾山、明山、獨山」三座山神，分別是連、趙、喬三位大王！",
+    "quiz": {
+      "question": "「三山國王」原本是廣東潮州人敬拜的哪三座守護神？",
+      "options": [
+        "巾山、明山、獨山三位山神",
+        "玉山、雪山、阿里山",
+        "陽明山、壽山、八卦山"
+      ],
+      "answer": 0,
+      "explain": "三山國王源自廣東揭陽縣巾山、明山、獨山之神，隨潮州閩粵先民渡臺後成為重要拓墾守護神。"
+    },
+    "adultHistory": "清乾隆三十八年（1773年）由廣東潮州移民合建（又名忠主宮），為屏東潮州鎮建城發展核心。見證南台灣六堆客家與潮州移民的跨族群墾殖史，現今廟前老街亦為重要地方生活文化軸線。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%BD%AE%E5%B7%9E%E4%B8%89%E5%B1%B1%E5%9C%8B%E7%8E%8B%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1758221",
+    "displayName": "草嶺慶雲宮",
+    "county": "宜蘭縣",
+    "tier": 2,
+    "deityCat": "yuhuang",
+    "foundedYear": 1797,
+    "foundedLabel": "清嘉慶二年（1797年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "大里天公廟（草嶺慶雲宮）就蓋在東北角海岸線和草嶺古道的終點！這座兩百多年的老廟背對著高山、面向遼闊的太平洋和龜山島。爬完草嶺古道的小朋友，最開心的就是下山來到大里天公廟吃碗熱呼呼的平安粥看大海！",
+    "funFact": "慶雲宮正前方可以一眼望見太平洋上的龜山島，風景超像一張明信片！",
+    "quiz": {
+      "question": "登山健行客走完歷史著名的「草嶺古道」下山時，通常會抵達哪一座面向龜山島的古老天公廟？",
+      "options": [
+        "大里草嶺慶雲宮",
+        "烘爐地南山福德宮",
+        "南鯤鯓代天府"
+      ],
+      "answer": 0,
+      "explain": "草嶺慶雲宮（大里天公廟）位於宜蘭頭城大里，背山面海正對龜山島，是走完草嶺古道的重要休憩與祈福點。"
+    },
+    "adultHistory": "清嘉慶二年（1797年）由吳沙入墾蘭陽時同行先民建祠奉祀玉皇大帝，道光十六年（1836年）建廟定名「慶雲宮」。面向太平洋與龜山島，緊鄰淡蘭古道草嶺段出口，為宜蘭歷史最久之天公廟。",
+    "officialUrl": "https://www.qingyun.org.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%8D%89%E5%B6%BA%E6%85%B6%E9%9B%B2%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748589",
+    "displayName": "花蓮港天宮",
+    "county": "花蓮縣",
+    "tier": 2,
+    "deityCat": "mazu",
+    "foundedYear": 1951,
+    "foundedLabel": "民國四十年（1951年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "花蓮港天宮是東台灣規模最壯觀的媽祖廟！廟裡這尊特別的大媽祖神像原本在中國大陸，後來跟著簡姓阿公搭船來到花蓮，1951年花蓮大地震時顯靈保護居民後大家才決議建廟。在這裡拜拜還能看到美麗的中央山脈當背景喔！",
+    "funFact": "花蓮港天宮擁有全台灣少數幾根「一體成型巨型整塊青斗石龍柱」，雕刻精細到令人佩服！",
+    "quiz": {
+      "question": "花蓮港天宮目前主祀的「天上聖母」，最早是由信眾從哪裡迎請到花蓮定居供奉的？",
+      "options": [
+        "大陸莆田湄洲分靈隨先民渡海來花蓮",
+        "從日本北海道飄來的",
+        "從南極洲帶回來的"
+      ],
+      "answer": 0,
+      "explain": "港天宮媽祖原由先民自湄洲迎來臺灣，歷經台北、花蓮多次輪祀與1951年大地震感應後建廟奉祀。"
+    },
+    "adultHistory": "緣起清代先民迎湄洲媽祖分靈輾轉落腳花蓮，1951年花蓮大地震後發起建廟，1977年動工、1989年峻工安座。以開闊山門與壯麗台灣廟殿工藝聞名，為花蓮地區最具代表性的媽祖大廟。",
+    "officialUrl": "http://www.50015.com.tw/",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E8%8A%B1%E8%93%AE%E6%B8%AF%E5%A4%A9%E5%AE%AE",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1756580",
+    "displayName": "台東玄武堂",
+    "county": "臺東縣",
+    "tier": 2,
+    "deityCat": "folk",
+    "foundedYear": 1989,
+    "foundedLabel": "民國七十八年（1989年）",
+    "heritageLevel": "縣定民俗（文化資產）",
+    "kidStory": "每逢元宵節在台東市區登場的「炮炸寒單爺」，是全國都聞名的震撼民俗！由台東玄武堂主辦時，勇敢的「肉身寒單爺」只穿紅短褲站在轎子上拿榕樹葉揮舞，大家拼命放鞭炮幫寒單爺取暖，因為相傳鞭炮炸得越旺，新的一年財運就越紅火喔！",
+    "funFact": "寒單爺其實是財神趙公明（玄壇元帥），因為怕冷才喜歡大家放鞭炮替祂暖身子！",
+    "quiz": {
+      "question": "為什麼台東元宵節時，大家要放鞭炮「炸寒單爺」？",
+      "options": [
+        "相傳寒單爺怕冷，放鞭炮替祂取暖能招來財氣",
+        "要把寒單爺嚇跑",
+        "慶祝火山爆發"
+      ],
+      "answer": 0,
+      "explain": "民間相傳武財神寒單爺（玄壇元帥）畏寒，因此用火熱鞭炮為其禦寒，象徵越炸越旺、迎來財運。"
+    },
+    "adultHistory": "寒單爺信仰約於1949年傳入臺東並採輪祀，1989年正式建堂立廟為玄武堂。其每年元宵期間舉辦之「炮炸肉身寒單爺」已登錄為臺東縣無形文化資產，並與「北天燈、南蜂炮」並稱台灣元宵三大民俗盛事。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E6%9D%B1%E7%8E%84%E6%AD%A6%E5%A0%82",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748094",
+    "displayName": "澎湖馬公北極殿",
+    "county": "澎湖縣",
+    "tier": 2,
+    "deityCat": "xuantian",
+    "foundedYear": 1690,
+    "foundedLabel": "清康熙二十九年（1690年）",
+    "heritageLevel": "縣定古蹟",
+    "kidStory": "馬公的東甲北極殿已有三百多年歷史！以前清朝海軍來到澎湖的時候，會把戰艦停靠在東甲北極殿旁邊的港口，所以這裡跟澎湖的歷史故事息息相關。廟裡保存了好多清代木雕和小巧精緻的石獅，還曾出過許多厲害的歷史名人呢！",
+    "funFact": "馬公舊城區以前分作東甲、南甲、北甲三個區域，東甲北極殿就是東甲居民最重要的守護神！",
+    "quiz": {
+      "question": "澎湖馬公東甲北極殿主要守護的神明是哪一位？",
+      "options": [
+        "北極玄天上帝（上帝公）",
+        "關聖帝君",
+        "文昌帝君"
+      ],
+      "answer": 0,
+      "explain": "澎湖東甲北極殿創於清康熙年間，主祀北極玄天上帝，為馬公「闔澎公廟」與三大甲頭廟之一。"
+    },
+    "adultHistory": "又稱東甲北極殿，清康熙二十九年（1690年）建廟（一說源於明末），為澎湖馬公重要公廟與傳統「三大甲頭廟」之首。保有日治時期重修鑿花工藝與澎湖少見之高挑大木構造，現為澎湖縣定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%94%B2%E5%8C%97%E6%A5%B5%E6%AE%BF",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1782636",
+    "displayName": "金門海印寺",
+    "county": "金門縣",
+    "tier": 2,
+    "deityCat": "buddha",
+    "foundedYear": 1265,
+    "foundedLabel": "南宋咸淳年間（1265–1274年）",
+    "heritageLevel": "縣定古蹟",
+    "kidStory": "建在金門最高峰太武山頂上的海印寺，竟然已經有七百五十多歲了，是宋朝就蓋好的千年古寺！走進大殿之前會經過一道在岩石縫裡鑿出來的「石門關」，過年時整個金門的阿公阿嬤、小朋友都會一起爬太武山拜拜看海喔！",
+    "funFact": "海印寺旁有塊明朝留下來刻著「海山第一」的巨大石門關，跟這座高山古寺一樣壯觀！",
+    "quiz": {
+      "question": "金門太武山上的古剎「海印寺」，最早可以追溯到中國歷史上的哪一個朝代？",
+      "options": [
+        "南宋（約七百五十多年前）",
+        "民國時期",
+        "唐太宗時期"
+      ],
+      "answer": 0,
+      "explain": "海印寺（太武巖寺）創建於南宋度宗咸淳年間，是金門歷史最悠久的佛教古寺。"
+    },
+    "adultHistory": "原稱太武巖寺，創於南宋度宗咸淳年間（1265–1274年），坐落金門太武山頂峰凹谷。歷經明代重修與近代戰火洗禮重建，寺外明代「石門關」為金門縣定古蹟，為金門正月初九登高拜佛第一勝地。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E6%AD%A6%E5%B1%B1%E6%B5%B7%E5%8D%B0%E5%AF%BA",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1762124",
+    "displayName": "新竹竹蓮寺",
+    "county": "新竹市",
+    "tier": 2,
+    "deityCat": "guanyin",
+    "foundedYear": 1781,
+    "foundedLabel": "清乾隆四十六年（1781年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "新竹人習慣稱呼竹蓮寺為「竹蓮寺觀音媽廟」，跟都城隍廟、長和宮並稱「新竹三大廟」！每年農曆七月七日七夕情人節這天，竹蓮寺會舉辦北台灣超有名的十六歲「做十六歲成年禮」，讓滿十六歲的青少年走過狀元門象徵長大獨立！",
+    "funFact": "竹蓮寺正殿裡供奉著一尊「七娘媽」（七星娘娘），是專門保護小朋友平安長大的溫柔女神喔！",
+    "quiz": {
+      "question": "新竹竹蓮寺每年七夕會為滿幾歲的青少年舉辦傳統的「成年禮（做十六歲）」？",
+      "options": [
+        "十六歲",
+        "十歲",
+        "三十歲"
+      ],
+      "answer": 0,
+      "explain": "竹蓮寺傳承北台灣少見的七夕「做十六歲」成年禮儀式，拜七娘媽感謝保佑孩童平安長大。"
+    },
+    "adultHistory": "清乾隆四十六年（1781年）由王世傑家族獻地興建，主祀觀音佛祖，並同祀七娘媽與註生娘娘。與新竹都城隍廟、長和宮並列新竹三大古廟，其七夕「做十六歲成年禮」為北台灣極具代表性的傳統生命禮俗。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%AB%B9%E8%93%AE%E5%AF%BA",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1753157",
+    "displayName": "二結王公廟",
+    "county": "宜蘭縣",
+    "tier": 2,
+    "deityCat": "folk",
+    "foundedYear": 1786,
+    "foundedLabel": "清乾隆五十一年（1786年）",
+    "heritageLevel": "縣定古蹟",
+    "kidStory": "宜蘭五結的二結王公廟做過一件震驚全台灣的超暖心大事—1997年蓋新廟時，上千位村民捨不得拆掉舊老廟，竟然齊心協力用繩子和鐵軌，花了兩週時間把整座兩層樓重的舊廟「整個搬家平移」九十公尺保留下來呢！",
+    "funFact": "每年農曆十一月十五王公生日時，二結王公廟都會舉辦超壯觀的「萬斤炭火過火」儀式喔！",
+    "quiz": {
+      "question": "1997年二結王公廟村民為了保留歷史舊廟，一起完成了一項什麼樣的奇蹟工程？",
+      "options": [
+        "「千人移廟」把整座舊廟整體平移保留下來",
+        "把舊廟搬到阿里山頂",
+        "用樂高積木重新拼出一座廟"
+      ],
+      "answer": 0,
+      "explain": "1997年「千人移廟」活動聚集上千民眾拉動鋼索平移舊廟，成為台灣社區營造史上經典的一頁。"
+    },
+    "adultHistory": "清乾隆五十一年（1786年）奉祀古公三王（柳、葉、英三位抗元忠臣）立廟。1997年因新建大廟發起「千人移廟」運動成功保存舊廟體，現舊廟為宜蘭縣定古蹟，「二結王公生過火」亦列為無形文化資產。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E7%B5%90%E7%8E%8B%E5%85%AC%E5%BB%9F",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1748715",
+    "displayName": "馬祖白馬尊王廟（清水）",
+    "county": "連江縣",
+    "tier": 2,
+    "deityCat": "pioneer",
+    "foundedYear": 1945,
+    "foundedLabel": "民國三十四年（1945年）",
+    "heritageLevel": "著名信仰中心",
+    "kidStory": "來到馬祖旅遊，會發現好多村莊都有「白馬尊王廟」！白馬尊王其實是古代閩越國的王子「騶寅」，因為騎著白馬幫民眾除害而受人尊敬。馬祖廟宇還有鮮豔的「封火山牆」屋頂像海浪或火焰一樣往上翹，超級特別喔！",
+    "funFact": "閩東建築特有的紅黃藍鮮豔「封火山牆」，是馬祖廟宇跟台灣本島廟宇最大的外觀區別！",
+    "quiz": {
+      "question": "馬祖各村莊常見的傳統「白馬尊王廟」，屋頂兩側常有像波浪或火焰向上翹起的牆壁，這叫作什麼？",
+      "options": [
+        "閩東特色「封火山牆」",
+        "玻璃帷幕牆",
+        "歐式尖塔"
+      ],
+      "answer": 0,
+      "explain": "馬祖屬於閩東文化圈，廟宇建築常見線條誇張、色彩鮮明的「封火山牆」，既可防火又具海神美感。"
+    },
+    "adultHistory": "白馬尊王為閩東福州與馬祖列島最具代表性的原鄉守護神（漢代閩越王郢三子騶寅或唐末王審知系統信仰融合）。清水境白馬尊王廟採鮮明閩東封火山牆建築語彙，展現馬祖獨特海洋聚落宗教景觀。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A6%AC%E5%B0%8A%E7%8E%8B",
+    "fallbackLat": null,
+    "fallbackLng": null
+  },
+  {
+    "xmlId": "1751858",
+    "displayName": "大肚磺溪書院",
+    "county": "臺中市",
+    "tier": 2,
+    "deityCat": "wenchang",
+    "foundedYear": 1888,
+    "foundedLabel": "清光緒十四年（1888年）",
+    "heritageLevel": "國定古蹟",
+    "kidStory": "台中大肚有一座超像紅磚四合院古堡的「磺溪書院」，以前是古代學生讀書準備考狀元的學校，裡面拜的是保佑讀書聰明的「文昌帝君」！它的磚牆上刻滿了花鳥和文字拼成的磚雕圖案，是全台灣最漂亮的傳統書院建築之一喔！",
+    "funFact": "磺溪書院又被叫做「文昌祠」，直到今天每到國中會考與大學學測前，仍有許多家長帶小孩來點燈祈福！",
+    "quiz": {
+      "question": "「磺溪書院」在清朝時期主要是一座什麼用途的建築？",
+      "options": [
+        "培養學生讀書考科舉的書院（內祀五文昌）",
+        "海軍訓練基地",
+        "茶葉烘焙倉庫"
+      ],
+      "answer": 0,
+      "explain": "磺溪書院建於1888年，為昔日大肚下堡文人雅士結社教學與奉祀五文昌帝君的教育場所。"
+    },
+    "adultHistory": "清光緒十四年（1888年）由西雝社仕紳倡建，為大肚區最早的文教機構，內奉五文昌帝君。建築以精緻閩南紅磚雕、燕尾屋脊與海棠門著稱，被譽為台灣磚雕藝術之最，現為國定古蹟。",
+    "officialUrl": "",
+    "wikiUrl": "https://zh.wikipedia.org/wiki/%E7%A3%BA%E6%BA%AA%E6%9B%B8%E9%99%A2",
+    "fallbackLat": null,
+    "fallbackLng": null
+  }
+]

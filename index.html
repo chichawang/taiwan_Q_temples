@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>台灣 Q 版神明寺廟探險地圖</title>
+  <meta name="description" content="結合內政部宗教開放資料與台灣 18 位 Q 版守護神明、57 座宗祠與 3,800+ 筆廟會慶典的互動 GIS 探險地圖，適合親子、國小國中生與文史愛好者探索全台 22 縣市信仰文化。">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C43724'/%3E%3Crect x='24' y='12' width='16' height='5' rx='2' fill='%23F4B942'/%3E%3Cellipse cx='32' cy='34' rx='16' ry='17' fill='%23FF6A3D' stroke='%23FFF8EE' stroke-width='2.5'/%3E%3Crect x='24' y='49' width='16' height='4' rx='2' fill='%23F4B942'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/deities.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <script src="./vendor/leaflet/leaflet.js" defer></script>
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body class="mode-youth map-style-q">
+  <header class="top-bar">
+    <div class="top-bar-brand">
+      <button
+        type="button"
+        id="toggle-filter-btn"
+        class="btn-pill btn-icon-label"
+        aria-expanded="true"
+        aria-controls="filter-drawer"
+        aria-label="開關探險篩選器"
+      >
+        <span aria-hidden="true">🧭</span>
+        <span class="btn-text">篩選</span>
+      </button>
+      <h1 class="brand-title">
+        <span class="brand-emblem" aria-hidden="true">🏮</span>
+        <span>台灣 Q 版神明寺廟探險地圖</span>
+      </h1>
+    </div>
+
+    <search class="search-box">
+      <div class="search-input-wrap">
+        <label for="search-input" class="visually-hidden">搜尋寺廟、宗祠、神明或縣市</label>
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="搜尋寺廟、神明、宗祠、縣市…"
+          autocomplete="off"
+          aria-autocomplete="list"
+          aria-controls="search-results"
+          aria-expanded="false"
+        >
+        <button
+          type="button"
+          id="search-clear-btn"
+          class="search-clear-btn"
+          aria-label="清除搜尋文字"
+          hidden
+        >✕</button>
+      </div>
+      <ul
+        id="search-results"
+        class="search-dropdown"
+        role="listbox"
+        aria-label="搜尋建議結果"
+        hidden
+      ></ul>
+    </search>
+
+    <div class="top-bar-actions" role="group" aria-label="地圖檢視與功能切換">
+      <button
+        type="button"
+        id="mode-toggle-btn"
+        class="btn-pill"
+        aria-pressed="false"
+        title="切換國小國中探險模式或成人文史模式"
+      >
+        <span aria-hidden="true">👦</span>
+        <span class="btn-label">國小國中探險</span>
+      </button>
+
+      <button
+        type="button"
+        id="motion-toggle-btn"
+        class="btn-pill"
+        aria-pressed="false"
+        title="切換神像動態效果"
+      >
+        <span aria-hidden="true">✨</span>
+        <span class="btn-label">動態神像</span>
+      </button>
+
+      <button
+        type="button"
+        id="map-style-btn"
+        class="btn-pill"
+        aria-pressed="false"
+        title="切換 Q 版故事地圖或標準地圖"
+      >
+        <span aria-hidden="true">🎨</span>
+        <span class="btn-label">Q版地圖</span>
+      </button>
+
+      <button
+        type="button"
+        id="passport-btn"
+        class="btn-pill btn-passport"
+        aria-haspopup="dialog"
+      >
+        <span aria-hidden="true">🏅</span>
+        <span class="btn-label">神明護照</span>
+        <span id="passport-badge" class="passport-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+
+    <aside
+      id="filter-drawer"
+      class="filter-drawer"
+      aria-label="地圖圖層與篩選器"
+    >
+      <div class="drawer-header">
+        <h2 class="drawer-title">探險控制台</h2>
+        <div class="drawer-header-actions">
+          <button type="button" id="reset-filters-btn" class="btn-text-action">全部重設</button>
+          <button
+            type="button"
+            id="close-filter-btn"
+            class="btn-close-small"
+            aria-label="收合探險控制台"
+          >✕</button>
+        </div>
+      </div>
+
+      <div class="drawer-scroll">
+        <section class="filter-section zoom-status-card" aria-labelledby="zoom-status-heading">
+          <div class="zoom-status-top">
+            <h3 id="zoom-status-heading" class="section-label">目前探索層級</h3>
+            <span id="zoom-level-badge" class="zoom-level-badge">Z8</span>
+          </div>
+          <p id="zoom-tier-label" class="zoom-tier-name">全台代表大廟</p>
+          <p id="zoom-tier-desc" class="zoom-tier-desc">放大地圖可解鎖地方名廟與巷弄信仰中心</p>
+          <div class="zoom-progress-track" aria-hidden="true">
+            <div id="zoom-progress-fill" class="zoom-progress-fill"></div>
+          </div>
+        </section>
+
+        <section class="filter-section" aria-labelledby="layers-heading">
+          <h3 id="layers-heading" class="section-label">地圖圖層</h3>
+          <div class="layer-toggles">
+            <label class="layer-chip">
+              <input type="checkbox" id="layer-temples" checked>
+              <span class="layer-chip-ui">
+                <span aria-hidden="true">🏯</span>
+                <span>寺廟</span>
+                <span id="count-temples-badge" class="chip-count">…</span>
+              </span>
+            </label>
+            <label class="layer-chip">
+              <input type="checkbox" id="layer-ancestral">
+              <span class="layer-chip-ui">
+                <span aria-hidden="true">🏛️</span>
+                <span>宗祠 (Ancestral)</span>
+                <span id="count-ancestral-badge" class="chip-count">…</span>
+              </span>
+            </label>
+            <label class="layer-chip">
+              <input type="checkbox" id="layer-festivals">
+              <span class="layer-chip-ui">
+                <span aria-hidden="true">🏮</span>
+                <span>廟會月曆 (Festival)</span>
+                <span id="count-festivals-badge" class="chip-count">…</span>
+              </span>
+            </label>
+          </div>
+
+          <div class="festival-month-box" id="festival-month-box">
+            <label for="lunar-month-select" class="month-label">農曆廟會月份</label>
+            <div class="month-controls">
+              <select id="lunar-month-select" class="month-select">
+                <option value="0">全年廟會（不限月份）</option>
+                <option value="1">農曆正月（新春、天公生、元宵）</option>
+                <option value="2">農曆二月（土地公頭牙、觀音誕）</option>
+                <option value="3">農曆三月（瘋媽祖、玄天上帝誕）</option>
+                <option value="4">農曆四月（浴佛節、神農大帝誕）</option>
+                <option value="5">農曆五月（城隍祭、霞海城隍誕）</option>
+                <option value="6">農曆六月（關帝誕、王爺千秋）</option>
+                <option value="7">農曆七月（中元普渡、義民節）</option>
+                <option value="8">農曆八月（中秋土地公、孔子誕）</option>
+                <option value="9">農曆九月（三太子誕、重陽慶典）</option>
+                <option value="10">農曆十月（水官大帝、謝平安）</option>
+                <option value="11">農曆十一月（阿彌陀佛誕、冬至）</option>
+                <option value="12">農曆十二月（尾牙、送神清屯）</option>
+              </select>
+            </div>
+            <p id="festival-month-summary" class="month-summary" hidden></p>
+          </div>
+        </section>
+
+        <section class="filter-section" aria-labelledby="counties-heading">
+          <div class="section-header-row">
+            <h3 id="counties-heading" class="section-label">22 縣市快速跳轉</h3>
+            <span id="active-county-label" class="section-meta">全台灣</span>
+          </div>
+          <div id="county-grid" class="county-grid" role="group" aria-label="台灣 22 縣市篩選"></div>
+        </section>
+
+        <section class="filter-section" aria-labelledby="deities-heading">
+          <div class="section-header-row">
+            <h3 id="deities-heading" class="section-label">18 位 Q 版神明</h3>
+            <span id="active-deity-label" class="section-meta">全部神明</span>
+          </div>
+          <div id="deity-chip-grid" class="deity-chip-grid" role="group" aria-label="主祀神祇篩選"></div>
+        </section>
+
+        <footer class="drawer-footer">
+          <p id="dataset-summary">資料來源：內政部全國宗教資訊系統 OpenData（寺廟、宗祠、宗教慶典）</p>
+        </footer>
+      </div>
+    </aside>
+
+    <section class="map-stage" aria-label="互動地圖區">
+      <div id="map" class="map-canvas" tabindex="0" aria-label="台灣寺廟互動地圖"></div>
+
+      <button
+        type="button"
+        id="reopen-filter-btn"
+        class="floating-filter-tab"
+        aria-controls="filter-drawer"
+        aria-expanded="false"
+        hidden
+      >
+        <span aria-hidden="true">🧭</span>
+        <span>開啟篩選</span>
+      </button>
+
+      <div id="map-pill-hint" class="map-pill-hint" role="status" aria-live="polite">
+        正在載入台灣寺廟地圖資料…
+      </div>
+
+      <div id="toast-banner" class="toast-banner" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <aside
+      id="info-panel"
+      class="info-panel"
+      role="complementary"
+      aria-label="寺廟與宗祠詳細資訊"
+      hidden
+    >
+      <div class="panel-topbar">
+        <span id="panel-kind-badge" class="panel-kind-badge">寺廟探險卡</span>
+        <div class="panel-topbar-actions">
+          <button type="button" id="panel-fly-btn" class="btn-small-outline" title="將地圖置中到此地點">
+            📍 定位
+          </button>
+          <button
+            type="button"
+            id="panel-close-btn"
+            class="btn-close-small"
+            aria-label="關閉詳細資訊面板"
+          >✕</button>
+        </div>
+      </div>
+      <div id="panel-body" class="panel-body"></div>
+    </aside>
+  </main>
+
+  <dialog
+    id="passport-dialog"
+    class="passport-dialog"
+    closedby="any"
+    aria-labelledby="passport-title"
+  >
+    <div class="passport-shell">
+      <header class="passport-header">
+        <div class="passport-title-group">
+          <h1 id="passport-title" class="passport-title">🏅 台灣神明護照</h1>
+          <p class="passport-subtitle">探索全台 22 縣市廟宇並完成小知識挑戰，收集 Q 版神明印章！</p>
+        </div>
+        <form method="dialog">
+          <button
+            type="submit"
+            value="close"
+            id="passport-close-btn"
+            class="btn-close-dialog"
+            aria-label="關閉台灣神明護照"
+            autofocus
+          >✕</button>
+        </form>
+      </header>
+      <div id="passport-body" class="passport-body"></div>
+    </div>
+  </dialog>
+  <script>
+    (function () {
+      var hint = document.getElementById('map-pill-hint');
+      var mapEl = document.getElementById('map');
+
+      if (window.location.protocol === 'file:') {
+        if (hint) {
+          hint.textContent = '⚠️ 請透過本機伺服器或 GitHub Pages 開啟';
+        }
+        if (mapEl) {
+          mapEl.style.display = 'flex';
+          mapEl.style.alignItems = 'center';
+          mapEl.style.justifyContent = 'center';
+          mapEl.style.padding = '24px';
+          mapEl.innerHTML =
+            '<div style="max-width:520px;background:#fffaf2;border:2px solid #e7c9a9;border-radius:20px;padding:24px 28px;box-shadow:0 16px 36px rgba(90,45,15,0.14);color:#3a2414;line-height:1.7;">' +
+              '<h2 style="margin:0 0 10px;font-size:1.25rem;color:#b83222;">🏮 需要透過本機伺服器開啟地圖</h2>' +
+              '<p style="margin:0 0 12px;font-size:0.95rem;">您目前是以雙擊檔案（<code>file://</code>）方式開啟網頁，瀏覽器基於安全性會阻擋載入地圖程式與 JSON 資料。</p>' +
+              '<ol style="margin:0 0 14px;padding-left:20px;font-size:0.95rem;">' +
+                '<li><strong>Windows 最快方式：</strong>直接雙擊資料夾中的 <code>啟動地圖預覽.bat</code>，系統會自動開啟 <code>http://localhost:8765/</code>。</li>' +
+                '<li><strong>終端機方式：</strong>在資料夾中執行 <code>python -m http.server 8765</code>，再開啟 <code>http://localhost:8765/</code>。</li>' +
+              '</ol>' +
+              '<p style="margin:0;font-size:0.88rem;color:#6d4c33;">💡 上傳到 <strong>GitHub Pages</strong> 後會自動使用 <code>https://</code> 網址，點開連結即可直接正常顯示！</p>' +
+            '</div>';
+        }
+        return;
+      }
+
+      setTimeout(function () {
+        if (!window.__TEMPLE_APP_BOOTED__ && hint) {
+          hint.textContent = '⚠️ 地圖模組載入逾時或發生錯誤，請按 F12 查看 Console 或重新整理頁面。';
+        }
+      }, 6000);
+    })();
+  </script>
+</body>
+</html>
