@@ -412,3 +412,25 @@ body.reduce-motion .q-marker-badge {
     border-color: ButtonText;
   }
 }
+
+/* ==========================================================================
+   Mobile & Coarse Pointer Ergonomics
+   ========================================================================== */
+
+@media (max-width: 600px) {
+  .q-marker-ribbon {
+    max-width: 112px;
+    font-size: 10.5px;
+    padding: 1.5px 6px;
+  }
+}
+
+@media (pointer: coarse) {
+  .q-marker--tier3 .q-marker-badge::after,
+  .q-marker--tier4 .q-marker-badge::after {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 9999px;
+  }
+}

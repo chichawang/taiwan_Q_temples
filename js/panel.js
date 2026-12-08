@@ -7,7 +7,9 @@ let refs = {
   kindBadge: null,
   closeBtn: null,
   flyBtn: null,
+  expandBtn: null,
   onFlyTo: null,
+  onClose: null,
   onStampAwarded: null,
   onOpenPassport: null,
 };
@@ -374,13 +376,25 @@ function renderPanel() {
   });
 }
 
+function setPanelExpanded(expanded) {
+  if (!refs.panel) return;
+  refs.panel.classList.toggle('is-expanded', expanded);
+  if (refs.expandBtn) {
+    refs.expandBtn.setAttribute('aria-expanded', String(expanded));
+    refs.expandBtn.setAttribute('aria-label', expanded ? '收合詳細資訊面板高度' : '展開詳細資訊面板高度');
+    refs.expandBtn.textContent = expanded ? '⬇ 收合' : '⬆ 展開';
+  }
+}
+
 export function initPanel({
   panelEl,
   bodyEl,
   kindBadgeEl,
   closeBtnEl,
   flyBtnEl,
+  expandBtnEl,
   onFlyTo,
+  onClose,
   onStampAwarded,
   onOpenPassport,
 }) {
@@ -389,15 +403,21 @@ export function initPanel({
   refs.kindBadge = kindBadgeEl;
   refs.closeBtn = closeBtnEl;
   refs.flyBtn = flyBtnEl;
+  refs.expandBtn = expandBtnEl;
   refs.onFlyTo = onFlyTo;
+  refs.onClose = onClose;
   refs.onStampAwarded = onStampAwarded;
   refs.onOpenPassport = onOpenPassport;
 
-  closeBtnEl?.addEventListener('click', closePanel);
+  closeBtnEl?.addEventListener('click', () => closePanel());
   flyBtnEl?.addEventListener('click', () => {
     if (currentItem) {
       refs.onFlyTo?.(currentItem);
     }
+  });
+  expandBtnEl?.addEventListener('click', () => {
+    const next = !refs.panel?.classList.contains('is-expanded');
+    setPanelExpanded(next);
   });
 }
 
@@ -411,16 +431,22 @@ export function openPanel(item, context = {}) {
       ? context.isAdultMode
       : currentContext.isAdultMode,
   };
+  setPanelExpanded(false);
   renderPanel();
   refs.panel.hidden = false;
   refs.panel.scrollTop = 0;
   if (refs.body) refs.body.scrollTop = 0;
 }
 
-export function closePanel() {
+export function closePanel({ notify = true } = {}) {
   if (!refs.panel) return;
+  const wasOpen = !refs.panel.hidden || currentItem !== null;
+  setPanelExpanded(false);
   refs.panel.hidden = true;
   currentItem = null;
+  if (notify && wasOpen) {
+    refs.onClose?.();
+  }
 }
 
 export function refreshPanelMode(isAdultMode) {

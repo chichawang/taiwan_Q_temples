@@ -8,6 +8,7 @@ import {
   updateFilters,
   flyToCounty,
   flyToTarget,
+  clearSelection,
   setSelectedId,
   getZoomTierInfo,
   invalidateMapSize,
@@ -126,6 +127,7 @@ function cacheDom() {
   dom.panelKindBadge = document.getElementById('panel-kind-badge');
   dom.panelCloseBtn = document.getElementById('panel-close-btn');
   dom.panelFlyBtn = document.getElementById('panel-fly-btn');
+  dom.panelExpandBtn = document.getElementById('panel-expand-btn');
   dom.panelBody = document.getElementById('panel-body');
 }
 
@@ -189,7 +191,13 @@ function renderCountyButtons() {
   });
 }
 
+function clearActiveSelection() {
+  closePanel({ notify: false });
+  clearSelection();
+}
+
 function selectCounty(county, shouldFly = true) {
+  clearActiveSelection();
   appState.county = county;
   if (dom.activeCountyLabel) {
     dom.activeCountyLabel.textContent = county || '全台灣';
@@ -251,6 +259,7 @@ function renderDeityChips() {
 }
 
 function selectDeity(cat) {
+  clearActiveSelection();
   appState.deityCat = cat;
   if (cat === 'ancestral' && !appState.showAncestral) {
     appState.showAncestral = true;
@@ -442,6 +451,10 @@ function applySearchHit(hit) {
       appState.showAncestral = true;
       if (dom.layerAncestral) dom.layerAncestral.checked = true;
       updateFilters({ showAncestral: true });
+    } else if (hit.type === 'temple' && !appState.showTemples) {
+      appState.showTemples = true;
+      if (dom.layerTemples) dom.layerTemples.checked = true;
+      updateFilters({ showTemples: true });
     }
     flyToTarget(item, { open: true });
   }
@@ -472,6 +485,9 @@ function handleMapStatus({ tierInfo, visibleCount, wasCapped, capLimit, allLoade
 }
 
 function handleSelectMarker(item) {
+  if (isMobileViewport() && !dom.filterDrawer?.classList.contains('is-collapsed')) {
+    setDrawerOpen(false);
+  }
   const enriched = appState.featuredById.get(String(item.id)) || item;
   openPanel(enriched, {
     loreMap: appState.loreMap,
@@ -490,6 +506,11 @@ function wireEvents() {
     setDrawerOpen(false);
   }
 
+  const mobileMq = window.matchMedia('(max-width: 900px)');
+  mobileMq.addEventListener('change', (e) => {
+    setDrawerOpen(!e.matches);
+  });
+
   dom.toggleFilterBtn?.addEventListener('click', () => {
     const currentlyCollapsed = dom.filterDrawer?.classList.contains('is-collapsed');
     setDrawerOpen(Boolean(currentlyCollapsed));
@@ -500,6 +521,7 @@ function wireEvents() {
 
   // Reset filters
   dom.resetFiltersBtn?.addEventListener('click', () => {
+    clearActiveSelection();
     appState.county = '';
     appState.deityCat = '';
     appState.showTemples = true;
@@ -520,19 +542,25 @@ function wireEvents() {
       showAncestral: false,
       showFestivals: false,
       lunarMonth: 0,
+      selectedId: null,
       pinnedItem: null,
     });
     flyToCounty({ center: [23.75, 120.95], zoom: 8 });
+    if (isMobileViewport()) {
+      setDrawerOpen(false);
+    }
     showToast('🔄 已重設全部篩選條件');
   });
 
   // Layer checkboxes
   dom.layerTemples?.addEventListener('change', () => {
+    clearActiveSelection();
     appState.showTemples = dom.layerTemples.checked;
     updateFilters({ showTemples: appState.showTemples });
   });
 
   dom.layerAncestral?.addEventListener('change', () => {
+    clearActiveSelection();
     appState.showAncestral = dom.layerAncestral.checked;
     updateFilters({ showAncestral: appState.showAncestral });
     if (appState.showAncestral) {
@@ -541,11 +569,13 @@ function wireEvents() {
   });
 
   dom.layerFestivals?.addEventListener('change', () => {
+    clearActiveSelection();
     appState.showFestivals = dom.layerFestivals.checked;
     updateFilters({ showFestivals: appState.showFestivals });
   });
 
   dom.lunarMonthSelect?.addEventListener('change', () => {
+    clearActiveSelection();
     const month = Number(dom.lunarMonthSelect.value || 0);
     appState.lunarMonth = month;
     if (month > 0) {
@@ -576,6 +606,12 @@ function wireEvents() {
     document.body.classList.toggle('mode-adult', appState.isAdultMode);
     document.body.classList.toggle('mode-youth', !appState.isAdultMode);
     dom.modeToggleBtn.setAttribute('aria-pressed', String(appState.isAdultMode));
+    dom.modeToggleBtn.setAttribute(
+      'aria-label',
+      appState.isAdultMode
+        ? '目前：成人文史模式，點擊切換國小國中探險模式'
+        : '目前：國小國中探險模式，點擊切換成人文史模式'
+    );
     dom.modeToggleBtn.innerHTML = appState.isAdultMode
       ? '<span aria-hidden="true">🎓</span><span class="btn-label">成人文史</span>'
       : '<span aria-hidden="true">👦</span><span class="btn-label">國小國中探險</span>';
@@ -586,6 +622,12 @@ function wireEvents() {
     appState.reduceMotion = !appState.reduceMotion;
     document.body.classList.toggle('reduce-motion', appState.reduceMotion);
     dom.motionToggleBtn.setAttribute('aria-pressed', String(appState.reduceMotion));
+    dom.motionToggleBtn.setAttribute(
+      'aria-label',
+      appState.reduceMotion
+        ? '目前：靜態神像，點擊切換動態神像'
+        : '動態神像效果，點擊切換靜態'
+    );
     dom.motionToggleBtn.innerHTML = appState.reduceMotion
       ? '<span aria-hidden="true">⏸️</span><span class="btn-label">靜態</span>'
       : '<span aria-hidden="true">✨</span><span class="btn-label">動態神像</span>';
@@ -596,6 +638,12 @@ function wireEvents() {
     document.body.classList.toggle('map-style-std', appState.isStdMap);
     document.body.classList.toggle('map-style-q', !appState.isStdMap);
     dom.mapStyleBtn.setAttribute('aria-pressed', String(appState.isStdMap));
+    dom.mapStyleBtn.setAttribute(
+      'aria-label',
+      appState.isStdMap
+        ? '目前：標準地圖，點擊切換 Q 版地圖'
+        : '目前：Q版地圖，點擊切換標準地圖'
+    );
     dom.mapStyleBtn.innerHTML = appState.isStdMap
       ? '<span aria-hidden="true">🗺️</span><span class="btn-label">標準地圖</span>'
       : '<span aria-hidden="true">🎨</span><span class="btn-label">Q版地圖</span>';
@@ -672,8 +720,7 @@ function wireEvents() {
       return;
     }
     if (isPanelOpen()) {
-      closePanel();
-      setSelectedId(null);
+      clearActiveSelection();
       return;
     }
     if (isMobileViewport() && !dom.filterDrawer?.classList.contains('is-collapsed')) {
@@ -701,6 +748,7 @@ async function boot() {
   try {
     initMap(dom.mapCanvas, {
       onSelect: handleSelectMarker,
+      onDeselect: () => closePanel({ notify: false }),
       onStatusChange: handleMapStatus,
     });
 
@@ -710,7 +758,9 @@ async function boot() {
       kindBadgeEl: dom.panelKindBadge,
       closeBtnEl: dom.panelCloseBtn,
       flyBtnEl: dom.panelFlyBtn,
+      expandBtnEl: dom.panelExpandBtn,
       onFlyTo: (item) => flyToTarget(item, { open: false }),
+      onClose: () => clearSelection(),
       onStampAwarded: (res, name) => {
         updateBadge();
         showToast(`🏅 已收集「${name}」印章！（神明 ${res.deityCount}/18 · 縣市 ${res.countyCount}/22）`);

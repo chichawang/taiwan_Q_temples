@@ -2,7 +2,7 @@
 <html lang="zh-Hant-TW">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>台灣 Q 版神明寺廟探險地圖</title>
   <meta name="description" content="結合內政部宗教開放資料與台灣 18 位 Q 版守護神明、57 座宗祠與 3,800+ 筆廟會慶典的互動 GIS 探險地圖，適合親子、國小國中生與文史愛好者探索全台 22 縣市信仰文化。">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C43724'/%3E%3Crect x='24' y='12' width='16' height='5' rx='2' fill='%23F4B942'/%3E%3Cellipse cx='32' cy='34' rx='16' ry='17' fill='%23FF6A3D' stroke='%23FFF8EE' stroke-width='2.5'/%3E%3Crect x='24' y='49' width='16' height='4' rx='2' fill='%23F4B942'/%3E%3C/svg%3E">
@@ -11,8 +11,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="./css/theme.css">
-  <link rel="stylesheet" href="./css/deities.css">
-  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/deities.css?v=20261209">
+  <link rel="stylesheet" href="./css/layout.css?v=20261209">
   <script src="./vendor/leaflet/leaflet.js" defer></script>
   <script type="module" src="./js/app.js"></script>
 </head>
@@ -73,6 +73,7 @@
         id="mode-toggle-btn"
         class="btn-pill"
         aria-pressed="false"
+        aria-label="目前：國小國中探險模式，點擊切換成人文史模式"
         title="切換國小國中探險模式或成人文史模式"
       >
         <span aria-hidden="true">👦</span>
@@ -84,6 +85,7 @@
         id="motion-toggle-btn"
         class="btn-pill"
         aria-pressed="false"
+        aria-label="動態神像效果，點擊切換靜態"
         title="切換神像動態效果"
       >
         <span aria-hidden="true">✨</span>
@@ -95,6 +97,7 @@
         id="map-style-btn"
         class="btn-pill"
         aria-pressed="false"
+        aria-label="目前：Q版地圖，點擊切換標準地圖"
         title="切換 Q 版故事地圖或標準地圖"
       >
         <span aria-hidden="true">🎨</span>
@@ -106,6 +109,7 @@
         id="passport-btn"
         class="btn-pill btn-passport"
         aria-haspopup="dialog"
+        aria-label="開啟台灣神明護照"
       >
         <span aria-hidden="true">🏅</span>
         <span class="btn-label">神明護照</span>
@@ -251,9 +255,18 @@
       aria-label="寺廟與宗祠詳細資訊"
       hidden
     >
+      <div class="panel-drag-handle" aria-hidden="true"></div>
       <div class="panel-topbar">
         <span id="panel-kind-badge" class="panel-kind-badge">寺廟探險卡</span>
         <div class="panel-topbar-actions">
+          <button
+            type="button"
+            id="panel-expand-btn"
+            class="btn-small-outline btn-panel-expand"
+            aria-expanded="false"
+            aria-label="展開詳細資訊面板"
+            title="展開或收合面板高度"
+          >⬆ 展開</button>
           <button type="button" id="panel-fly-btn" class="btn-small-outline" title="將地圖置中到此地點">
             📍 定位
           </button>

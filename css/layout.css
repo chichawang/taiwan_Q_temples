@@ -2,6 +2,16 @@
    Taiwan Q-Version Temple GIS Map — Responsive GIS Layout & Components
    ========================================================================== */
 
+:root {
+  --target-size: 24px;
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+}
+
 *,
 *::before,
 *::after {
@@ -23,7 +33,32 @@ body {
 body {
   display: flex;
   flex-direction: column;
-  height: 100svh;
+  height: 100vh;
+  height: 100dvh;
+  overflow-wrap: break-word;
+}
+
+img,
+video {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+:where(a, code) {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+.story-text,
+.festival-desc,
+.zoom-tier-desc,
+.passport-subtitle {
+  text-wrap: pretty;
 }
 
 button,
@@ -61,7 +96,7 @@ select {
   justify-content: space-between;
   gap: 10px;
   min-height: 56px;
-  padding: 6px 14px;
+  padding: max(6px, env(safe-area-inset-top, 0px)) max(14px, env(safe-area-inset-right, 0px)) 6px max(14px, env(safe-area-inset-left, 0px));
   background: var(--topbar-bg, linear-gradient(135deg, #fffaf2 0%, #fff1df 100%));
   border-bottom: 2px solid var(--border-warm, #ebd6bc);
   box-shadow: 0 2px 10px rgba(74, 42, 20, 0.08);
@@ -409,6 +444,7 @@ select {
   flex: 1 1 auto;
   overflow-y: auto;
   overscroll-behavior: contain;
+  scroll-padding-bottom: max(20px, env(safe-area-inset-bottom, 0px));
   padding: 12px 14px 20px;
   display: flex;
   flex-direction: column;
@@ -736,7 +772,7 @@ select {
 .floating-filter-tab {
   position: absolute;
   top: 12px;
-  left: 12px;
+  left: 56px;
   z-index: 900;
   display: inline-flex;
   align-items: center;
@@ -833,6 +869,10 @@ select {
   visibility: hidden;
 }
 
+.panel-drag-handle {
+  display: none;
+}
+
 .panel-topbar {
   display: flex;
   align-items: center;
@@ -871,15 +911,21 @@ select {
   cursor: pointer;
 }
 
+.btn-panel-expand {
+  display: none;
+}
+
 .btn-small-outline:hover {
   background: #fff6e5;
 }
 
 .panel-body {
+  container: panel-body / inline-size;
   flex: 1 1 auto;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 14px 16px 26px;
+  scroll-padding-bottom: max(26px, calc(16px + env(safe-area-inset-bottom, 0px)));
+  padding: 14px 16px max(26px, calc(16px + env(safe-area-inset-bottom, 0px)));
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -1350,10 +1396,12 @@ dialog::backdrop {
 }
 
 .passport-body {
+  container: passport-body / inline-size;
   flex: 1 1 auto;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 16px 20px 22px;
+  scroll-padding-bottom: max(22px, calc(16px + env(safe-area-inset-bottom, 0px)));
+  padding: 16px 20px max(22px, calc(16px + env(safe-area-inset-bottom, 0px)));
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -1526,18 +1574,37 @@ body.reduce-motion .btn-pill {
 @media (max-width: 900px) {
   .top-bar {
     flex-wrap: wrap;
-    padding: 6px 10px;
+    padding: max(6px, env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right, 0px)) 6px max(10px, env(safe-area-inset-left, 0px));
     gap: 6px;
+  }
+
+  .top-bar-brand {
+    flex: 1 1 0;
+    min-width: 0;
+    gap: 6px;
+  }
+
+  .brand-title {
+    font-size: clamp(0.8rem, 0.72rem + 0.5vw, 0.96rem);
+    white-space: normal;
+    line-height: 1.2;
   }
 
   .search-box {
     order: 3;
     flex: 1 1 100%;
     max-width: none;
+    min-width: 0;
+  }
+
+  .search-dropdown {
+    max-height: min(50dvh, 340px);
+    overscroll-behavior: contain;
   }
 
   .top-bar-actions {
     margin-left: auto;
+    gap: 5px;
   }
 
   .btn-pill .btn-label {
@@ -1548,12 +1615,20 @@ body.reduce-motion .btn-pill {
     display: inline;
   }
 
+  /* #toggle-filter-btn is always visible in .top-bar on mobile; hide floating tab so it never covers Leaflet zoom controls */
+  .floating-filter-tab {
+    display: none !important;
+  }
+
   .filter-drawer {
     position: fixed;
     top: 0;
     left: 0;
     bottom: 0;
-    height: 100svh;
+    width: min(320px, 88vw);
+    width: min(320px, 88dvw);
+    height: 100vh;
+    height: 100dvh;
     z-index: 1250;
     margin-left: 0;
     transform: translateX(0);
@@ -1564,6 +1639,246 @@ body.reduce-motion .btn-pill {
     transform: translateX(-104%);
   }
 
+  .drawer-header {
+    padding-top: max(10px, env(safe-area-inset-top, 0px));
+    padding-left: max(14px, env(safe-area-inset-left, 0px));
+  }
+
+  .drawer-scroll {
+    padding-left: max(14px, env(safe-area-inset-left, 0px));
+    padding-bottom: max(24px, calc(16px + env(safe-area-inset-bottom, 0px)));
+  }
+
+  /* Mobile Bottom Sheet for Temple Info Panel */
+  .info-panel {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: auto;
+    max-height: 58dvh;
+    border-left: 0;
+    border-top: 2px solid var(--border-warm, #ebd6bc);
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 -8px 28px rgba(44, 30, 22, 0.22);
+    overflow: hidden;
+    transform: translateY(0);
+  }
+
+  .info-panel.is-expanded {
+    height: 86dvh;
+    max-height: 86dvh;
+  }
+
+  .info-panel[hidden] {
+    transform: translateY(104%);
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  .panel-drag-handle {
+    display: block;
+    width: 42px;
+    height: 4px;
+    border-radius: 999px;
+    background: #d6bc99;
+    margin: 8px auto 2px;
+    flex-shrink: 0;
+  }
+
+  .panel-topbar {
+    padding: 6px 12px 8px;
+    border-radius: 0;
+  }
+
+  .btn-panel-expand {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .map-pill-hint {
+    bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+    max-width: calc(100% - 20px);
+    font-size: 0.72rem;
+    padding: 5px 11px;
+  }
+
+  .toast-banner {
+    top: 10px;
+    max-width: calc(100% - 20px);
+    font-size: 0.8rem;
+    padding: 7px 14px;
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  .passport-dialog {
+    width: calc(100vw - 16px);
+    width: calc(100dvw - 16px);
+    max-height: min(90dvh, 760px);
+    border-radius: 16px;
+  }
+
+  .passport-header {
+    padding: 12px 14px;
+  }
+
+  .passport-title {
+    font-size: 1.08rem;
+  }
+
+  .passport-body {
+    padding: 12px 14px max(20px, calc(14px + env(safe-area-inset-bottom, 0px)));
+    gap: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .top-bar-brand .btn-text {
+    display: none;
+  }
+
+  .brand-emblem {
+    display: none;
+  }
+
+  .btn-passport .btn-label {
+    display: none;
+  }
+
+  .btn-pill {
+    padding: 0 9px;
+    gap: 4px;
+  }
+
+  .panel-body {
+    padding: 12px 12px max(24px, calc(16px + env(safe-area-inset-bottom, 0px)));
+    gap: 12px;
+  }
+
+  .leaflet-control-attribution {
+    font-size: 10px !important;
+    max-width: 75vw;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+  .search-input,
+  .month-select {
+    font-size: 1rem;
+  }
+}
+
+@media (pointer: coarse) {
+  :where(
+    .btn-pill,
+    .btn-close-small,
+    .btn-small-outline,
+    .btn-close-dialog,
+    .county-btn,
+    .deity-chip,
+    .layer-chip-ui,
+    .quiz-option-btn,
+    .ext-link-btn,
+    .passport-county-btn,
+    .month-select,
+    .search-input,
+    .search-item,
+    .btn-stamp,
+    .btn-mini-link
+  ) {
+    min-block-size: var(--target-size);
+  }
+
+  :where(
+    .btn-pill,
+    .btn-close-small,
+    .btn-small-outline,
+    .btn-close-dialog,
+    .btn-stamp,
+    .btn-mini-link
+  ) {
+    min-inline-size: var(--target-size);
+    justify-content: center;
+  }
+
+  .search-clear-btn {
+    width: 26px;
+    height: 26px;
+  }
+
+  .search-clear-btn::after {
+    content: "";
+    position: absolute;
+    inset: -9px;
+  }
+}
+
+/* ==========================================================================
+   Container Queries (Panel & Passport Self-Adaptation)
+   ========================================================================== */
+
+@container panel-body (inline-size < 360px) {
+  .panel-hero {
+    gap: 10px;
+  }
+
+  .panel-hero-svg {
+    width: 66px;
+    height: 66px;
+  }
+
+  .panel-hero-svg svg {
+    max-width: 56px;
+    max-height: 56px;
+  }
+
+  .stamp-cta-bar {
+    flex-wrap: wrap;
+  }
+}
+
+@container panel-body (inline-size < 320px) {
+  .external-links-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@container passport-body (inline-size < 460px) {
+  .passport-stats-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .passport-stat-box {
+    padding: 8px 6px;
+  }
+
+  .passport-stat-num {
+    font-size: 1.05rem;
+  }
+
+  .passport-stat-label {
+    font-size: 0.68rem;
+  }
+
+  .passport-deity-grid {
+    grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+    gap: 6px;
+  }
+
+  .passport-county-grid {
+    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+    gap: 6px;
+  }
+}
+
+@container passport-body (inline-size < 300px) {
   .passport-stats-row {
     grid-template-columns: 1fr;
   }

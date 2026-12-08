@@ -8,6 +8,7 @@ let map = null;
 let markerLayer = null;
 let callbacks = {
   onSelect: null,
+  onDeselect: null,
   onStatusChange: null,
 };
 
@@ -161,6 +162,12 @@ export function initMap(containerEl, cbs = {}) {
   };
 
   map.on('zoomend moveend', scheduleRender);
+  map.on('click', () => {
+    if (filters.selectedId !== null || filters.pinnedItem !== null) {
+      clearSelection();
+      callbacks.onDeselect?.();
+    }
+  });
   return map;
 }
 
@@ -253,8 +260,20 @@ export function updateFilters(partialFilters) {
   renderVisibleMarkers();
 }
 
+export function clearSelection() {
+  const hadSelection = filters.selectedId !== null || filters.pinnedItem !== null;
+  filters.selectedId = null;
+  filters.pinnedItem = null;
+  if (hadSelection) {
+    renderVisibleMarkers();
+  }
+}
+
 export function setSelectedId(id) {
   filters.selectedId = id ? String(id) : null;
+  if (!filters.selectedId) {
+    filters.pinnedItem = null;
+  }
   renderVisibleMarkers();
 }
 
@@ -410,8 +429,12 @@ export function renderVisibleMarkers() {
     }
   }
 
-  // 3. Always include pinned search/selected target
-  if (filters.pinnedItem) {
+  // 3. Include pinned search/selected target only while actively selected
+  if (
+    filters.pinnedItem &&
+    filters.selectedId !== null &&
+    String(filters.pinnedItem.id ?? '') === String(filters.selectedId)
+  ) {
     addCandidate(filters.pinnedItem);
   }
 
@@ -427,8 +450,17 @@ export function renderVisibleMarkers() {
       title: item.displayName || item.name || '',
     });
 
-    marker.on('click', () => {
-      filters.selectedId = String(item.id ?? '');
+    marker.on('click', (e) => {
+      if (e?.originalEvent) {
+        L.DomEvent.stopPropagation(e.originalEvent);
+      }
+      const clickedId = String(item.id ?? '');
+      if (filters.selectedId !== null && clickedId === String(filters.selectedId)) {
+        clearSelection();
+        callbacks.onDeselect?.();
+        return;
+      }
+      filters.selectedId = clickedId;
       filters.pinnedItem = item;
       renderVisibleMarkers();
       callbacks.onSelect?.(item);
